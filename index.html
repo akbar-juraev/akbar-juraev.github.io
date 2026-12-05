@@ -4,250 +4,166 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Akbar Juraev</title>
-<meta name="description" content="Akbar Juraev: undergraduate researcher in robot learning and human-AI interaction at the University of Birmingham.">
+<meta name="description" content="Akbar Juraev, undergraduate researcher in robot learning and human-AI interaction at the University of Birmingham.">
 <link rel="icon" href="assets/icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+try{if(localStorage.getItem('theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}
+</script>
 <style>
-:root{--bg:#fdfdfb;--text:#1d1f21;--muted:#5d6266;--faint:#8a8f93;--rule:#e6e4df;
-  --accent:#8c1d18;--card:#f5f4f0;--link:#1a4f8b}
-@media (prefers-color-scheme:dark){:root{--bg:#16181a;--text:#e8e6e1;--muted:#a7abae;
-  --faint:#7c8184;--rule:#2c2f32;--accent:#e07a6f;--card:#1f2225;--link:#8db8ec}}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Source Serif 4",Georgia,serif;-webkit-font-smoothing:antialiased}
-a{color:var(--link);text-decoration:none} a:hover{text-decoration:underline;text-underline-offset:3px}
-.wrap{max-width:920px;margin:0 auto;padding:0 20px}
-.sans{font-family:Inter,system-ui,sans-serif}
-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:52px;font:500 14px/1 Inter,system-ui,sans-serif}
-nav .name{color:var(--text);font-weight:600}
-nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
-nav ul a{color:var(--muted)} nav ul a:hover{color:var(--text);text-decoration:none}
-
-header.intro{display:grid;grid-template-columns:170px 1fr;gap:36px;padding:48px 0 32px;align-items:start}
-header.intro{row-gap:0}
-header.intro img{width:170px;height:200px;object-fit:cover;object-position:top;border-radius:4px;grid-row:span 2}
-h1{font-weight:600;font-size:36px;line-height:1.1;margin:0 0 8px}
-.role{font:15px/1.55 Inter,system-ui,sans-serif;color:var(--muted);margin:0 0 14px}
-.bio{margin:0 0 6px}
-.labs{list-style:none;margin:10px 0 0;padding:0;font:14px/1.5 Inter,system-ui,sans-serif;color:var(--muted)}
-.labs li{margin:3px 0}
-.links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:18px;font:500 14px/1 Inter,system-ui,sans-serif;align-items:center}
-.links a.cv{border:1px solid var(--rule);padding:8px 12px;border-radius:4px;color:var(--text)}
-.links a.cv:hover{border-color:var(--faint);text-decoration:none}
-
-section{padding:30px 0;border-top:1px solid var(--rule)}
-h2{font:600 13px/1 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 20px}
-
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
-.card{background:var(--card);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
-.card video,.card .ph{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:#000}
-.card .body{padding:14px 16px 16px}
-.card .t{font-weight:600;font-size:17px;line-height:1.3;margin:0}
-.card .m{font:13px/1.4 Inter,system-ui,sans-serif;color:var(--faint);margin:4px 0 8px}
-.card .d{margin:0;color:var(--muted);font-size:15px}
-.card .l{font:500 13px/1 Inter,system-ui,sans-serif;margin-top:10px}
-.card .l a{margin-right:14px}
-
-h3.sub{font:600 15px/1.3 Inter,system-ui,sans-serif;margin:36px 0 4px}
-p.group{font:500 12px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);margin:20px 0 6px}
-ul.all{list-style:none;margin:0;padding:0}
-ul.all li{padding:5px 0;border-bottom:1px solid var(--rule)}
-ul.all li span{color:var(--muted);font-size:15px}
-ul.all li span::before{content:" \00B7  ";color:var(--faint)}
-.pub{padding:8px 0 14px}
-.pub .t{font-weight:600;font-size:17px}
-.pub .v{font:14px/1.5 Inter,system-ui,sans-serif;color:var(--muted)}
-.badge{display:inline-block;font:600 11px/1 Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);border:1px solid currentColor;border-radius:3px;padding:4px 6px;margin-right:8px;vertical-align:1px}
-
-.news{list-style:none;margin:0;padding:0}
-.news li{display:grid;grid-template-columns:90px 1fr;gap:16px;padding:5px 0}
-.news time{font:14px/1.6 Inter,system-ui,sans-serif;color:var(--faint)}
-
-.row{display:grid;grid-template-columns:1fr auto;gap:0 16px;padding:7px 0}
-.row .t{font-weight:600} .row .o{grid-column:1/-1;color:var(--muted);font-size:15px}
-.row .d{font:14px/1.6 Inter,system-ui,sans-serif;color:var(--faint);text-align:right}
-footer{border-top:1px solid var(--rule);padding:24px 0 48px;color:var(--faint);font:13px/1.6 Inter,system-ui,sans-serif}
-
-@media (max-width:700px){
-  nav ul{display:none}
-  header.intro{grid-template-columns:84px 1fr;gap:16px;padding-top:24px}
-  header.intro img{width:84px;height:100px;grid-row:auto}
-  h1{font-size:26px}
-  .role{font-size:13px}
-  .bio,.labs,.links{grid-column:1/-1}
-  .grid{grid-template-columns:1fr}
-  .news li{grid-template-columns:1fr;gap:0}
-  .row{grid-template-columns:1fr}.row .d{text-align:left}
+:root{--bg:#fff;--text:#222;--muted:#666;--rule:#ddd;--link:#1772d0;--hover:#f09228}
+:root[data-theme=dark]{--bg:#1b1b1b;--text:#ddd;--muted:#999;--rule:#3a3a3a;--link:#6aa8f0;--hover:#f0a050}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 Georgia,"Times New Roman",serif}
+a{color:var(--link);text-decoration:none}
+a:hover{color:var(--hover)}
+.page{max-width:800px;margin:0 auto;padding:40px 20px 60px}
+.toggle{position:absolute;top:14px;right:18px;font:13px/1 Georgia,serif;color:var(--muted);background:none;border:0;cursor:pointer;padding:6px}
+.toggle:hover{color:var(--hover)}
+.top{display:flex;gap:32px;align-items:flex-start}
+.top .text{flex:1}
+.top img{width:160px;border-radius:50%;aspect-ratio:1;object-fit:cover;object-position:50% 20%}
+h1{font-weight:normal;font-size:32px;margin:0 0 10px}
+p{margin:0 0 12px}
+.small{color:var(--muted);font-size:15px}
+.links{text-align:center;margin:18px 0 0}
+.links a{margin:0 6px;white-space:nowrap}
+h2{font-weight:normal;font-size:22px;margin:40px 0 14px;padding-bottom:4px;border-bottom:1px solid var(--rule)}
+table.proj{border-collapse:collapse;width:100%}
+table.proj td{vertical-align:middle;padding:12px 0}
+table.proj td.media{width:220px;padding-right:20px}
+table.proj video,table.proj img{width:220px;display:block;border:1px solid var(--rule)}
+.title{font-weight:bold}
+.pub{margin:0 0 14px}
+ul{margin:0;padding-left:20px}
+li{margin:4px 0}
+.cat{font-style:italic;color:var(--muted);margin:16px 0 4px}
+.foot{margin-top:50px;text-align:right;font-size:13px;color:var(--muted)}
+@media (max-width:600px){
+  .page{padding-top:48px}
+  .top{flex-direction:column-reverse;align-items:center;gap:16px}
+  .top h1{text-align:center}
+  .top img{width:110px}
+  table.proj td{display:block;padding:6px 0}
+  table.proj td.media{width:auto;padding:14px 0 0}
+  table.proj video,table.proj img{width:100%}
 }
 </style>
 </head>
 <body>
-<nav><div class="wrap">
-  <a class="name" href="#">Akbar Juraev</a>
-  <ul>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#publications">Publications</a></li>
-    <li><a href="#news">News</a></li>
-    <li><a href="#about">About</a></li>
-    <li><a href="assets/Akbar_Juraev_CV_Academic.pdf">CV</a></li>
-  </ul>
-</div></nav>
+<button class="toggle" id="toggle" type="button">dark</button>
+<div class="page">
 
-<main class="wrap">
-<header class="intro">
-  <img src="assets/photo.jpg" alt="Akbar Juraev">
-  <div>
+<div class="top">
+  <div class="text">
     <h1>Akbar Juraev</h1>
-    <p class="role">AI &amp; Computer Science, University of Birmingham<br>Robotics &amp; Software Engineer, Drone EduTrain</p>
-  </div>
-  <div class="bio" style="grid-column:2">
-    I work on robot learning and human-AI interaction: how people notice and correct an AI's mistakes, and how those corrections can teach robots.
-    <ul class="labs">
-      <li><a href="https://extremeroboticslab.org/">Extreme Robotics Lab</a>, with <a href="https://cesar514.com">Cesar Contreras</a></li>
-      <li>Research Assistant, <a href="https://virtualrealitylab.netlify.app">Virtual Reality Lab</a>, with <a href="https://eyalofek.org/">Eyal Ofek</a>, Daniele Giunchi and <a href="https://massimilianodiluca.info">Max Di Luca</a></li>
-    </ul>
-    <div class="links">
-      <a class="cv" href="assets/Akbar_Juraev_CV_Academic.pdf">Academic CV</a>
-      <a class="cv" href="assets/Akbar_Juraev_CV_Industry.pdf">Industry CV</a>
-      <a href="mailto:axj509@student.bham.ac.uk">axj509@student.bham.ac.uk</a>
-      <a href="https://github.com/abyyworld">GitHub</a>
-      <a href="https://www.linkedin.com/in/akbarjuraev">LinkedIn</a>
+    <p>I am an undergraduate in Artificial Intelligence &amp; Computer Science at the <a href="https://www.birmingham.ac.uk/">University of Birmingham</a>. I work on robot learning and human-AI interaction: how people notice and correct an AI's mistakes, and how those corrections can teach robots.</p>
+    <p>I am a Research Assistant in the <a href="https://virtualrealitylab.netlify.app">Virtual Reality Lab</a> with <a href="https://eyalofek.org/">Eyal Ofek</a>, Daniele Giunchi and <a href="https://massimilianodiluca.info">Max Di Luca</a>, and work with <a href="https://cesar514.com">Cesar Contreras</a> in the <a href="https://extremeroboticslab.org/">Extreme Robotics Lab</a>. I am also a Robotics &amp; Software Engineer at Drone EduTrain.</p>
+    <p class="links">
+      <a href="mailto:axj509@student.bham.ac.uk">Email</a> /
+      <a href="assets/Akbar_Juraev_CV_Academic.pdf">CV</a> /
+      <a href="assets/Akbar_Juraev_CV_Industry.pdf">Industry CV</a> /
+      <a href="https://github.com/abyyworld">GitHub</a> /
+      <a href="https://www.linkedin.com/in/akbarjuraev">LinkedIn</a> /
       <a href="https://orcid.org/0009-0008-7883-6699">ORCID</a>
-    </div>
+    </p>
   </div>
-</header>
+  <img src="assets/photo.jpg" alt="Akbar Juraev">
+</div>
 
-<section id="projects">
-  <h2>Selected Projects</h2>
-  <div class="grid">
-    <div class="card">
-      <video src="assets/media/correction.mp4" autoplay muted loop playsinline preload="metadata"></video>
-      <div class="body">
-        <p class="t">Where Should a Human Correction Go?</p>
-        <p class="m">Robot learning &middot; MuJoCo, Franka Panda</p>
-        <p class="d">When a person fixes a robot's mistake, which moment should it learn from? Correcting where the failure becomes visible beat correcting at its cause by over 9x.</p>
-        <div class="l"><a href="https://github.com/abyyworld/Interactive-correction-for-manipulation">Code</a></div>
-      </div>
-    </div>
-    <div class="card">
-      <video src="assets/media/language.mp4" autoplay muted loop playsinline preload="metadata"></video>
-      <div class="body">
-        <p class="t">Language to Robot Actions, Verified</p>
-        <p class="m">LLM planning &middot; MuJoCo, Franka Panda</p>
-        <p class="d">An LLM turns an instruction into a plan, and a verifier rejects steps the arm cannot reach before anything moves.</p>
-        <div class="l"><a href="https://github.com/abyyworld/language-to-robot-actions">Code</a></div>
-      </div>
-    </div>
-    <div class="card">
-      <video src="assets/media/roomcall.mp4" autoplay muted loop playsinline preload="metadata"></video>
-      <div class="body">
-        <p class="t">RoomCall</p>
-        <p class="m">3D scanning &middot; physics &middot; video calls</p>
-        <p class="d">Scan a room with a phone, share one link, and everyone on the call walks around it and moves the real furniture together.</p>
-        <div class="l"><a href="https://github.com/abyyworld/LiteReality/blob/main/doc/roomcall.md">Code</a></div>
-      </div>
-    </div>
-    <div class="card">
-      <video src="assets/media/grasping.mp4" autoplay muted loop playsinline preload="metadata"></video>
-      <div class="body">
-        <p class="t">Learning to Grasp Without Labels</p>
-        <p class="m">Robot learning &middot; MuJoCo</p>
-        <p class="d">A network that learns where and how to grip from the simulator's own trial and error, with no human labelling.</p>
-        <div class="l"><a href="https://github.com/abyyworld/Simulated-grasping">Code</a></div>
-      </div>
-    </div>
-    <div class="card">
-      <img class="ph" src="assets/media/ros2.png" alt="Latency chart for the ROS 2 pipeline" style="object-fit:contain;background:#fff">
-      <div class="body">
-        <p class="t">Real-Time ROS 2 Perception</p>
-        <p class="m">ROS 2 &middot; C++ &middot; RGB-D camera to robot arm</p>
-        <p class="d">A camera-to-arm pipeline in C++ that keeps up with every frame at the full 30 Hz.</p>
-        <div class="l"><a href="https://github.com/abyyworld/ros2-grasp-latency">Code</a></div>
-      </div>
-    </div>
-    <div class="card">
-      <img class="ph" src="assets/media/scaling.png" alt="Grasp success against training data, per seed" style="object-fit:contain;background:#fff">
-      <div class="body">
-        <p class="t">Seeds vs Data in Grasp Learning</p>
-        <p class="m">NVIDIA Isaac Lab &middot; GPU-parallel training</p>
-        <p class="d">Scaled training to 32x the data and found the random seed alone moves results more than a doubling of data, so fair comparisons need multiple seeds.</p>
-        <div class="l"><a href="https://github.com/abyyworld/isaac-grasp-scaling">Code</a></div>
-      </div>
-    </div>
-  </div>
+<h2>Publications</h2>
+<p class="pub"><span class="title">Omni-Connect: one workspace across laptop, phone and tablet, driven by hand gestures</span><br>
+<b>Akbar Juraev</b>, with Eyal Ofek<br>
+<span class="small">First author. In preparation for ACM UIST 2027.</span></p>
+<p class="pub"><span class="title">AgenticXR: Safe Agentic Authoring Inside Immersive Environments</span><br>
+Co-author, with Daniele Giunchi<br>
+<span class="small">In revision.</span></p>
 
-  <h3 class="sub">All projects</h3>
-  <p class="group">Robot learning</p>
-  <ul class="all">
-    <li><a href="https://github.com/abyyworld/Interactive-correction-for-manipulation">Where should a human correction go</a><span>which moment of a fixed mistake a robot should learn from</span></li>
-    <li><a href="https://github.com/abyyworld/language-to-robot-actions">Language to robot actions, verified</a><span>LLM plans checked for reachability before the arm moves</span></li>
-    <li><a href="https://github.com/abyyworld/Simulated-grasping">Learning to grasp without labels</a><span>grasp network trained on the simulator's own trial and error</span></li>
-    <li><a href="https://github.com/abyyworld/isaac-grasp-scaling">Seeds vs data in grasp learning</a><span>NVIDIA Isaac Lab: comparisons need multiple seeds</span></li>
-    <li><a href="https://github.com/abyyworld/erl-semantic-mapping">Correlated errors in 3D semantic maps</a><span>why a more accurate labeller can build a worse map</span></li>
-    <li><a href="https://github.com/abyyworld/vla-evals">Robot policy evaluation harness</a><span>says better, worse or not enough data, never a guess</span></li>
-    <li><a href="https://github.com/abyyworld/teleop-pipeline">Teleoperation demonstration pipeline</a><span>flags poor demonstrations before they reach training</span></li>
-  </ul>
-  <p class="group">Robot systems</p>
-  <ul class="all">
-    <li><a href="https://github.com/abyyworld/ros2-grasp-latency">Real-time ROS 2 perception</a><span>C++ camera-to-arm pipeline at the full 30 Hz</span></li>
-    <li><a href="https://github.com/abyyworld/robot-fleet-loop">Fleet learning loop</a><span>simulated fleet that retrains and safely rolls out new policies</span></li>
-    <li><a href="https://github.com/abyyworld/edge-policy-runtime">Over-the-air updates for robots</a><span>signed updates that must pass a health check on the robot</span></li>
-    <li><a href="https://github.com/abyyworld/Drone-visualisation-training">On-device drone inspection</a><span>people detection and tracking on the drone's handheld controller</span></li>
-  </ul>
-  <p class="group">Human-AI interaction and XR</p>
-  <ul class="all">
-    <li>Omni-Connect<span>laptop, phone and tablet as one workspace, controlled by hand gestures</span></li>
-    <li>AgenticXR<span>AI agents that edit a VR world safely by testing changes on a hidden copy first</span></li>
-    <li><a href="https://github.com/abyyworld/say-it-again">Say It Again</a><span>who gets the blame when a voice-driven AI makes a mistake in VR</span></li>
-    <li><a href="https://github.com/abyyworld/indoor-llm">LLM-designed emotional VR rooms</a><span>can an LLM design a room that makes you feel calm</span></li>
-    <li><a href="https://github.com/abyyworld/LiteReality/blob/main/doc/roomcall.md">RoomCall</a><span>a scanned, shared 3D room for video calls</span></li>
-  </ul>
-  <p class="group">Software</p>
-  <ul class="all">
-    <li><a href="https://github.com/abyyworld/Cicatrixa">Cicatrixa</a><span>finds the line that crashed an app, writes a test, then fixes it</span></li>
-    <li><a href="https://github.com/abyyworld/internship-tracker">Role Radar</a><span>over 3,000 open internships re-checked daily against each employer's own site</span></li>
-    <li><a href="https://github.com/abyyworld/arise">Arise</a><span>app that turns any goal into daily tasks, works offline</span></li>
-    <li><a href="https://github.com/abyyworld/buddy">Buddy</a><span>private voice AI for Mac and phone</span></li>
-  </ul>
-</section>
+<h2>Projects</h2>
+<table class="proj">
+<tr><td class="media"><video src="assets/media/correction.mp4" autoplay muted loop playsinline preload="metadata"></video></td>
+<td><span class="title">Where Should a Human Correction Go?</span><br>
+When a person fixes a robot's mistake, which moment should it learn from? Correcting where the failure becomes visible beat correcting at its cause by over 9x.<br>
+<a href="https://github.com/abyyworld/Interactive-correction-for-manipulation">code</a></td></tr>
 
-<section id="publications">
-  <h2>Publications</h2>
-  <div class="pub">
-    <div class="t">Omni-Connect: one workspace across laptop, phone and tablet, driven by hand gestures</div>
-    <div class="v"><span class="badge">First author</span>In preparation for ACM UIST 2027, with Eyal Ofek</div>
-  </div>
-  <div class="pub">
-    <div class="t">AgenticXR: Safe Agentic Authoring Inside Immersive Environments</div>
-    <div class="v"><span class="badge">Co-author</span>In revision, with Daniele Giunchi</div>
-  </div>
-</section>
+<tr><td class="media"><video src="assets/media/language.mp4" autoplay muted loop playsinline preload="metadata"></video></td>
+<td><span class="title">Language to Robot Actions, Verified</span><br>
+An LLM turns an instruction into a plan, and a verifier rejects steps the arm cannot reach before anything moves.<br>
+<a href="https://github.com/abyyworld/language-to-robot-actions">code</a></td></tr>
 
-<section id="news">
-  <h2>News</h2>
-  <ul class="news">
-    <li><time>Jun 2026</time><span>Joined Drone EduTrain (venture-backed, UzCombinator Season 2) as Robotics &amp; Software Engineer.</span></li>
-    <li><time>Jun 2026</time><span>Finished Year 1 of my BSc with a First.</span></li>
-    <li><time>May 2026</time><span>Started as a Research Assistant in the School of Computer Science, University of Birmingham.</span></li>
-  </ul>
-</section>
+<tr><td class="media"><video src="assets/media/grasping.mp4" autoplay muted loop playsinline preload="metadata"></video></td>
+<td><span class="title">Learning to Grasp Without Labels</span><br>
+A network that learns where and how to grip from the simulator's own trial and error, with no human labelling.<br>
+<a href="https://github.com/abyyworld/Simulated-grasping">code</a></td></tr>
 
-<section id="about">
-  <h2>Education &amp; Experience</h2>
-  <div class="row"><span class="t">BSc Artificial Intelligence &amp; Computer Science</span><span class="d">2025 to 2028</span>
-    <span class="o">University of Birmingham &middot; First Class predicted</span></div>
-  <div class="row"><span class="t">Robotics &amp; Software Engineer</span><span class="d">Jun 2026 to now</span>
-    <span class="o">Drone EduTrain, Tashkent</span></div>
-  <div class="row"><span class="t">Research Assistant</span><span class="d">May 2026 to now</span>
-    <span class="o">School of Computer Science, University of Birmingham</span></div>
-  <div class="row"><span class="t">Informatics Olympiad of Uzbekistan</span><span class="d">School years</span>
-    <span class="o">School representative at the regional and national rounds feeding IOI team selection</span></div>
-</section>
-</main>
+<tr><td class="media"><video src="assets/media/roomcall.mp4" autoplay muted loop playsinline preload="metadata"></video></td>
+<td><span class="title">RoomCall</span><br>
+Scan a room with a phone, share one link, and everyone on a video call walks around it and moves the real furniture together.<br>
+<a href="https://github.com/abyyworld/LiteReality/blob/main/doc/roomcall.md">code</a></td></tr>
 
-<footer><div class="wrap">Akbar Juraev &middot; Birmingham, UK</div></footer>
+<tr><td class="media"><img src="assets/media/scaling.png" alt="Grasp success against training data for several seeds"></td>
+<td><span class="title">Seeds vs Data in Grasp Learning</span><br>
+In NVIDIA Isaac Lab, the random seed alone moved results more than doubling the data, so fair comparisons need multiple seeds.<br>
+<a href="https://github.com/abyyworld/isaac-grasp-scaling">code</a></td></tr>
+
+<tr><td class="media"><img src="assets/media/ros2.png" alt="Latency chart for the ROS 2 pipeline"></td>
+<td><span class="title">Real-Time ROS 2 Perception</span><br>
+A C++ camera-to-arm pipeline that keeps up with every frame at the full 30 Hz.<br>
+<a href="https://github.com/abyyworld/ros2-grasp-latency">code</a></td></tr>
+</table>
+
+<h2>All Projects</h2>
+<p class="cat">Robot learning</p>
+<ul>
+<li><a href="https://github.com/abyyworld/Interactive-correction-for-manipulation">Where should a human correction go</a>: which moment of a fixed mistake a robot should learn from</li>
+<li><a href="https://github.com/abyyworld/language-to-robot-actions">Language to robot actions, verified</a>: LLM plans checked for reachability before the arm moves</li>
+<li><a href="https://github.com/abyyworld/Simulated-grasping">Learning to grasp without labels</a>: grasp network trained on the simulator's own trial and error</li>
+<li><a href="https://github.com/abyyworld/isaac-grasp-scaling">Seeds vs data in grasp learning</a>: comparisons need multiple seeds</li>
+<li><a href="https://github.com/abyyworld/erl-semantic-mapping">Correlated errors in 3D semantic maps</a>: why a more accurate labeller can build a worse map</li>
+<li><a href="https://github.com/abyyworld/vla-evals">Robot policy evaluation harness</a>: says better, worse or not enough data, never a guess</li>
+<li><a href="https://github.com/abyyworld/teleop-pipeline">Teleoperation demonstration pipeline</a>: flags poor demonstrations before they reach training</li>
+</ul>
+<p class="cat">Robot systems</p>
+<ul>
+<li><a href="https://github.com/abyyworld/ros2-grasp-latency">Real-time ROS 2 perception</a>: C++ camera-to-arm pipeline at the full 30 Hz</li>
+<li><a href="https://github.com/abyyworld/robot-fleet-loop">Fleet learning loop</a>: simulated fleet that retrains and safely rolls out new policies</li>
+<li><a href="https://github.com/abyyworld/edge-policy-runtime">Over-the-air updates for robots</a>: signed updates that must pass a health check on the robot</li>
+<li><a href="https://github.com/abyyworld/Drone-visualisation-training">On-device drone inspection</a>: people detection and tracking on the drone's handheld controller (Drone EduTrain)</li>
+</ul>
+<p class="cat">Human-AI interaction and XR</p>
+<ul>
+<li>Omni-Connect: laptop, phone and tablet as one workspace, controlled by hand gestures</li>
+<li>AgenticXR: AI agents that edit a VR world safely by testing changes on a hidden copy first</li>
+<li><a href="https://github.com/abyyworld/say-it-again">Say It Again</a>: who gets the blame when a voice-driven AI makes a mistake in VR</li>
+<li><a href="https://github.com/abyyworld/indoor-llm">LLM-designed emotional VR rooms</a>: can an LLM design a room that makes you feel calm</li>
+<li><a href="https://github.com/abyyworld/LiteReality/blob/main/doc/roomcall.md">RoomCall</a>: a scanned, shared 3D room for video calls</li>
+</ul>
+<p class="cat">Software</p>
+<ul>
+<li><a href="https://github.com/abyyworld/Cicatrixa">Cicatrixa</a>: finds the line that crashed an app, writes a test, then fixes it</li>
+<li><a href="https://github.com/abyyworld/internship-tracker">Role Radar</a>: over 3,000 open internships re-checked daily against each employer's own site</li>
+<li><a href="https://github.com/abyyworld/arise">Arise</a>: app that turns any goal into daily tasks, works offline</li>
+<li><a href="https://github.com/abyyworld/buddy">Buddy</a>: private voice AI for Mac and phone</li>
+</ul>
+
+<h2>News</h2>
+<ul>
+<li>Jun 2026: Joined Drone EduTrain (venture-backed, UzCombinator Season 2) as Robotics &amp; Software Engineer.</li>
+<li>Jun 2026: Finished Year 1 of my BSc with a First.</li>
+<li>May 2026: Started as a Research Assistant at the University of Birmingham.</li>
+</ul>
+
+<p class="foot">Last updated December 2026</p>
+</div>
+<script>
+(function(){
+  var b=document.getElementById('toggle'),r=document.documentElement;
+  function label(){b.textContent=r.dataset.theme==='dark'?'light':'dark'}
+  label();
+  b.onclick=function(){
+    if(r.dataset.theme==='dark'){delete r.dataset.theme}else{r.dataset.theme='dark'}
+    try{localStorage.setItem('theme',r.dataset.theme||'light')}catch(e){}
+    label();
+  };
+})();
+</script>
 </body>
 </html>
