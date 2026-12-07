@@ -77,6 +77,7 @@ section h1{font:300 40px/1.15 Montserrat,sans-serif;margin:0}
 .exp{margin:0 0 20px}
 .exp .t{font:500 18px/1.35 Montserrat,sans-serif}
 .exp .o{color:var(--muted)}
+.exp ul{margin:6px 0 0;padding-left:20px;font-size:15px} .exp li{margin:3px 0}
 
 .news{list-style:none;margin:0;padding:0}
 .news li{display:grid;grid-template-columns:96px 1fr;gap:12px;margin:0 0 10px}
@@ -163,6 +164,11 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
       <div class="v">First author &middot; in preparation, targeting ACM UIST 2027</div>
     </div>
     <div class="pub">
+      <div class="t">AgenticXR: Safe Agentic Authoring Inside Immersive Environments</div>
+      <div class="a">With Daniele Giunchi</div>
+      <div class="v">Co-author &middot; in revision</div>
+    </div>
+    <div class="pub">
       <div class="t">HapticJND: An Open Meta-Analysis of Human Force and Stiffness Discrimination Thresholds</div>
       <div class="a"><b>Akbar Juraev</b></div>
       <div class="v">First author &middot; in preparation, targeting IEEE World Haptics 2027</div>
@@ -236,15 +242,38 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
   <div>
     <div class="exp"><div class="t">Research Assistant</div>
       <div class="o">Extreme Robotics Lab, University of Birmingham &middot; Sep 2026 to present</div>
-      <div class="o">With Cesar Contreras</div>
-      <div class="d">Tested and demoed slip-sensing grip control on the lab's UR10e cell, and worked to bring it to other arms (ROS 2, MoveIt).</div></div>
+      <div class="o">With Cesar Contreras &middot; ROS 2, MoveIt, RViz</div>
+      <ul>
+        <li>Tested a low-cost retrofit slip sensor on the lab's physical UR10e cell and demoed it to the lab's researchers: two optical sensors at the fingertips of a Robotiq gripper measure slip speed, and a PI controller tightens the grip in capped steps until slip stops.</li>
+        <li>Wrote trial and analysis tooling and fixes for the demonstrator Krithik Raj built, for a planned comparison against the cell's built-in wrist force/torque and gripper signals.</li>
+        <li>Worked to bring the controller to other arms, adding Franka Panda and KUKA LBR robot profiles with RViz models.</li>
+      </ul></div>
     <div class="exp"><div class="t">Research Assistant</div>
       <div class="o">Virtual Reality Lab, University of Birmingham &middot; May 2026 to present</div>
       <div class="o">With Eyal Ofek, Daniele Giunchi and Max Di Luca</div>
-      <div class="d">First author on Omni-Connect; VR study software and participant studies.</div></div>
+      <ul>
+        <li>First author on Omni-Connect: built the hand-gesture pipeline on Meta Project Aria Gen 2 glasses and a real-time WebSocket-to-UDP bridge with automatic reconnection, so a gesture moves content between laptop, phone and tablet; ran the user study and did the analysis.</li>
+        <li>Built VR study software deployed on Meta Quest headsets (task scenes, condition management, real-time event logging) and ran participant sessions; wrote the ethics and exclusion protocol for an MSc user study and ran its pilot sessions.</li>
+      </ul></div>
     <div class="exp"><div class="t">Robotics &amp; Software Engineer</div>
-      <div class="o">Drone EduTrain, Tashkent (summer), then remote &middot; Jun 2026 to present</div>
-      <div class="d">Shipped the on-device drone inspection app the company demos to investors, running on its handheld controller with no network.</div></div>
+      <div class="o">Drone EduTrain, venture-backed, winner of UzCombinator Season 2 &middot; Jun 2026 to present</div>
+      <div class="o">Tashkent (summer), then remote &middot; Python, PyTorch, LiteRT</div>
+      <ul>
+        <li>Deployed the person detector on the drone's MK15 handheld controller with LiteRT, so the inspection app the company demos to investors runs with no network, as an Android build and an offline browser version.</li>
+        <li>Chose the detector by testing each on real flight video at the speed the MK15 actually runs it, and shipped the one that found the most people there.</li>
+        <li>Wrote tracking that keeps one identity per person across frames, so each person is counted once, and moved detection off the drawing loop so the interface stays responsive.</li>
+        <li>Working on wind turbine blade inspection: real-time crack and corrosion detection from drone video. In progress.</li>
+      </ul></div>
+    <div class="exp"><div class="t">Student Ambassador</div>
+      <div class="o">Birmingham International Academy, University of Birmingham &middot; Oct 2025 to Jun 2026</div>
+      <ul>
+        <li>Gave welcome talks to incoming Foundation Year students, most of them international, on handling the coursework and adapting to life in the UK, and organised events to help them settle in.</li>
+      </ul></div>
+    <div class="exp"><div class="t">Tutor and Admissions Mentor</div>
+      <div class="o">SATashkent College Prep Company, Tashkent &middot; Sep 2024 to Jan 2025</div>
+      <ul>
+        <li>Taught English and mathematics one-on-one with personalised feedback, co-designed test questions, and guided students and their families through university admissions.</li>
+      </ul></div>
   </div>
 </div></section>
 
