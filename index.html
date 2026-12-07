@@ -105,7 +105,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
 <nav class="navbar"><div class="container">
   <a class="brand" href="#">Akbar Juraev</a>
   <ul>
-    <li><a href="#publications">Publications</a></li>
+    <li><a href="#manuscripts">Manuscripts</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#news">News</a></li>
@@ -154,18 +154,18 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
   </div>
 </div>
 
-<section id="publications"><div class="grid">
-  <div><h1>Publications</h1><p class="lead">Manuscripts in preparation.</p></div>
+<section id="manuscripts"><div class="grid">
+  <div><h1>Manuscripts</h1></div>
   <div>
     <div class="pub">
-      <div class="t">Omni-Connect: one workspace across laptop, phone and tablet, driven by hand gestures</div>
+      <div class="t">Omni-Connect: Gesture-Driven Cross-Device Interaction</div>
       <div class="a"><b>Akbar Juraev</b>, with Eyal Ofek</div>
-      <div class="v">First author &middot; in preparation for ACM UIST 2027</div>
+      <div class="v">First author &middot; in preparation, targeting ACM UIST 2027</div>
     </div>
     <div class="pub">
-      <div class="t">HapticJND: an open meta-analysis of human force and stiffness discrimination thresholds</div>
+      <div class="t">HapticJND: An Open Meta-Analysis of Human Force and Stiffness Discrimination Thresholds</div>
       <div class="a"><b>Akbar Juraev</b></div>
-      <div class="v">First author &middot; in preparation for IEEE World Haptics 2027</div>
+      <div class="v">First author &middot; in preparation, targeting IEEE World Haptics 2027</div>
     </div>
   </div>
 </div></section>
@@ -176,7 +176,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
     <div class="project">
       <video src="assets/media/roomcall.mp4" autoplay muted loop playsinline preload="metadata"></video>
       <div><p class="t">Haptic Perception of AI Physics Errors</p>
-        <p>Do people notice when a scanned digital twin of their own room gets object weight and friction wrong, and does touch make those errors easier or harder to spot? Haptic conditions use controller vibration and a Grabity-style handheld weight display. Study designed and ethics approved; pre-registration drafted, data collection planned. It runs on RoomCall, which I built: a phone LiDAR scan becomes a physics-ready MuJoCo room that everyone on a video call opens from one link.</p></div>
+        <p>Do people notice when a scanned digital twin of their own room gets object weight and friction wrong, and does touch make those errors easier or harder to spot? Haptic conditions use controller vibration and a Grabity-style handheld weight display. Ethics approved and pre-registration drafted; data collection planned. The study runs on RoomCall, which I built: a phone LiDAR scan becomes a physics-ready MuJoCo room in 2 s that everyone on a call opens from one link, with objects cut out of the scan so people can grab and throw them.</p></div>
     </div>
     <div class="project">
       <img class="chart" src="assets/media/slip.png" alt="Slip control demonstrator in simulation mode" loading="lazy">
@@ -186,7 +186,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
     <div class="project">
       <video src="assets/media/hackathon.mp4" autoplay muted loop playsinline preload="metadata"></video>
       <div><p class="t">Reality Check Hackathon</p>
-        <p>A team entry with Komiljon Kosimov and Shohjahon Jonuzokov (London, Nov 2026): a model-based pipeline for a simulated UR12e arm, with a MuJoCo twin of the cell and scripted motions gated by grasp and seat checks. The team's safety guard on every command cut peak contact force in the organisers' simulator from 663 N to under the 150 N protective-stop limit, and the team placed 5th of 20. Clip: a local re-run of the team's pipeline in the organisers' simulator, seating a bolt and a nut in the fixture, then placing a bolt in the tray.</p>
+        <p>A team entry with Komiljon Kosimov and Shohjahon Jonuzokov (London, Nov 2026): a model-based pipeline for a simulated UR12e arm, with a MuJoCo twin of the cell and scripted motions gated by grasp and seat checks. The team's safety guard on every command cut peak contact force in the organisers' simulator from 663 N to under the 150 N protective-stop limit, and the team placed 5th of 20 and presented the pipeline to the judges and investors at the final. Clip: a local re-run of the team's pipeline in the organisers' simulator, seating a bolt and a nut in the fixture, then placing a bolt in the tray.</p>
         <a class="btn" href="https://github.com/abyyworld/sim2real-squad-policy"><i class="fa-brands fa-github"></i> Code</a></div>
     </div>
     <div class="project">
@@ -204,13 +204,13 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
     <div class="project">
       <img class="chart" src="assets/media/ros2.png" alt="Latency chart for the ROS 2 pipeline" loading="lazy">
       <div><p class="t">Real-Time ROS 2 Perception</p>
-        <p>The same RGB-D to Franka Panda pipeline in C++ and Python: the C++ node keeps every frame at the full 30 Hz, and the Python node's gap traced to its maths library and closed by switching to OpenBLAS.</p>
+        <p>The same RGB-D to Franka Panda pipeline, built in C++ and in Python. The C++ node keeps every frame at the camera's full 30 Hz. The Python node fell behind because of its maths library, not the language, and switching to OpenBLAS closed the gap.</p>
         <a class="btn" href="https://github.com/abyyworld/ros2-grasp-latency"><i class="fa-brands fa-github"></i> Code</a></div>
     </div>
     <div class="project">
       <img class="chart" src="assets/media/semantic.png" alt="Map quality per seed for two labellers" loading="lazy">
       <div><p class="t">Correlated Errors in 3D Semantic Maps</p>
-        <p>A camera sees each surface from a narrow band of angles, so labelling errors repeat. A 70%-accurate labeller with independent errors built a better map than an 85%-accurate one whose errors repeat by angle, on 10 of 10 seeds.</p>
+        <p>A camera sees each surface from a narrow band of angles, so labelling errors repeat. A less accurate labeller whose errors are independent built a better 3D map than a more accurate one whose errors repeat by viewing angle, on every seed tested.</p>
         <a class="btn" href="https://github.com/abyyworld/semantic-mapping"><i class="fa-brands fa-github"></i> Code</a></div>
     </div>
 
@@ -237,13 +237,13 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
     <div class="exp"><div class="t">Research Assistant</div>
       <div class="o">Extreme Robotics Lab, University of Birmingham &middot; Sep 2026 to present</div>
       <div class="o">With Cesar Contreras</div>
-      <div class="d">Slip-sensing grip control for a Robotiq gripper on the lab's UR10e cell (ROS 2, MoveIt).</div></div>
+      <div class="d">Tested and demoed slip-sensing grip control on the lab's UR10e cell, and worked to bring it to other arms (ROS 2, MoveIt).</div></div>
     <div class="exp"><div class="t">Research Assistant</div>
       <div class="o">Virtual Reality Lab, University of Birmingham &middot; May 2026 to present</div>
       <div class="o">With Eyal Ofek, Daniele Giunchi and Max Di Luca</div>
       <div class="d">First author on Omni-Connect; VR study software and participant studies.</div></div>
     <div class="exp"><div class="t">Robotics &amp; Software Engineer</div>
-      <div class="o">Drone EduTrain, Tashkent &middot; Jun 2026 to present</div>
+      <div class="o">Drone EduTrain, Tashkent (summer), then remote &middot; Jun 2026 to present</div>
       <div class="d">Shipped the on-device drone inspection app the company demos to investors, running on its handheld controller with no network.</div></div>
   </div>
 </div></section>
@@ -252,7 +252,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
   <div><h1>News</h1></div>
   <div>
     <ul class="news">
-      <li><time>Nov 2026</time><span>Competed at the Reality Check robotics hackathon in London with team Sim2Real Squad, building a model-based MuJoCo pipeline for simulated UR12e fastener tasks.</span></li>
+      <li><time>Nov 2026</time><span>Competed at the Reality Check robotics hackathon in London with team Sim2Real Squad, building a model-based MuJoCo pipeline for simulated UR12e fastener tasks; placed 5th of 20 teams.</span></li>
       <li><time>Sep 2026</time><span>Joined the <a href="https://extremeroboticslab.org/">Extreme Robotics Lab</a> as a Research Assistant, working with Cesar Contreras.</span></li>
       <li><time>Sep 2026</time><span>Released two robotics studies: real-time ROS 2 perception in C++, and how much the random seed alone moves grasp-learning results in NVIDIA Isaac Lab.</span></li>
       <li><time>Jun 2026</time><span>Joined Drone EduTrain (venture-backed, UzCombinator Season 2) as Robotics &amp; Software Engineer.</span></li>
