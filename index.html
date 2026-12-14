@@ -177,12 +177,17 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
 </div></section>
 
 <section id="projects"><div class="grid">
-  <div><h1>Projects</h1><p class="lead">Selected robotics and haptics work.</p></div>
+  <div><h1>Projects</h1><p class="lead">Robots, touch and the people who use them.</p></div>
   <div>
     <div class="project">
       <video src="assets/media/roomcall.mp4" autoplay muted loop playsinline preload="metadata"></video>
+      <div><p class="t">RoomCall</p>
+        <p>Step inside a real room together on a video call. Scan a room with a phone, send one link, and everyone lands in it. Objects are cut out of the scan, so people can grab them and throw them, and one physics simulation runs for everyone. Ready in 2 seconds, photoreal in 10.</p></div>
+    </div>
+    <div class="project">
+      <img src="assets/media/roomcall-chair.jpg" alt="A scanned room in RoomCall with a chair lifted off the floor" loading="lazy">
       <div><p class="t">Haptic Perception of AI Physics Errors</p>
-        <p>Do people notice when a scanned digital twin of their own room gets object weight and friction wrong, and does touch make those errors easier or harder to spot? Haptic conditions use controller vibration and a Grabity-style handheld weight display. Ethics approved and pre-registration drafted; data collection planned. The study runs on RoomCall, which I built: a phone LiDAR scan becomes a physics-ready MuJoCo room in 2 s that everyone on a call opens from one link, with objects cut out of the scan so people can grab and throw them.</p></div>
+        <p>Do people notice when a scanned digital twin of their own room gets object weight and friction wrong, and does touch make those errors easier or harder to spot? The study runs on RoomCall. Haptic conditions use controller vibration and a Grabity-style handheld weight display. Ethics approved and pre-registration drafted; data collection planned.</p></div>
     </div>
     <div class="project">
       <img class="chart" src="assets/media/slip.png" alt="Slip control demonstrator in simulation mode" loading="lazy">
@@ -202,37 +207,41 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
         <a class="btn" href="https://github.com/abyyworld/Interactive-correction-for-manipulation"><i class="fa-brands fa-github"></i> Code</a></div>
     </div>
     <div class="project">
-      <img class="chart" src="assets/media/scaling.png" alt="Grasp success against training data for several seeds" loading="lazy">
-      <div><p class="t">Seeds vs Data in Grasp Learning</p>
-        <p>Training on 32x the data in MuJoCo, the random seed alone shifted the grasp benchmark more than doubling the data did, so grasp comparisons need multiple seeds.</p>
-        <a class="btn" href="https://github.com/abyyworld/Simulated-grasping/blob/main/docs/scaling.md"><i class="fa-brands fa-github"></i> Code</a></div>
+      <img src="assets/media/ribota.jpg" alt="A home robot with its hand up, next to the phone screen it is calling" loading="lazy">
+      <div><p class="t">Ribota: A Home Robot That Asks</p>
+        <p>When a home robot is not sure, it stops, puts its hand up and rings its owner. The owner answers in a few seconds and can share that answer, so other homes learn it too. Built alone in one day at the Orchestra Hackathon, Entrepreneurs First, London, with simulated homes. Picture: a redesign made after the hackathon.</p>
+        <a class="btn" href="https://github.com/abyyworld/orchestra-project"><i class="fa-brands fa-github"></i> Code</a></div>
     </div>
     <div class="project">
-      <img class="chart" src="assets/media/ros2.png" alt="Latency chart for the ROS 2 pipeline" loading="lazy">
-      <div><p class="t">Real-Time ROS 2 Perception</p>
-        <p>The same RGB-D to Franka Panda pipeline, built in C++ and in Python. The C++ node keeps every frame at the camera's full 30 Hz. The Python node fell behind because of its maths library, not the language, and switching to OpenBLAS closed the gap.</p>
-        <a class="btn" href="https://github.com/abyyworld/ros2-grasp-latency"><i class="fa-brands fa-github"></i> Code</a></div>
+      <video src="assets/media/grasping.mp4" autoplay muted loop playsinline preload="metadata"></video>
+      <div><p class="t">Learning to Grasp Without Labels</p>
+        <p>A network that looks at one depth image and scores where to grip, learned from the simulator's own trial and error. Training on 32x the data, the random seed alone shifted the benchmark more than doubling the data did, so grasp comparisons need multiple seeds.</p>
+        <a class="btn" href="https://github.com/abyyworld/Simulated-grasping"><i class="fa-brands fa-github"></i> Code</a></div>
+    </div>
+
+    <p class="cat" style="margin-top:40px">Human-AI interaction and XR</p>
+    <div class="project">
+      <img src="assets/media/vr-rooms.jpg" alt="The same VR room in four colours and materials" loading="lazy">
+      <div><p class="t">LLM-Designed Affective VR Rooms</p>
+        <p>Can a language model design a room that makes you feel calm? It picks the colour, material, roughness and light. Picture: four looks of the same room, set by hand as examples.</p>
+        <a class="btn" href="https://github.com/abyyworld/indoor-llm"><i class="fa-brands fa-github"></i> Code</a></div>
     </div>
     <div class="project">
-      <img class="chart" src="assets/media/semantic.png" alt="Map quality per seed for two labellers" loading="lazy">
-      <div><p class="t">Correlated Errors in 3D Semantic Maps</p>
-        <p>A camera sees each surface from a narrow band of angles, so labelling errors repeat. A less accurate labeller whose errors are independent built a better 3D map than a more accurate one whose errors repeat by viewing angle, on every seed tested.</p>
-        <a class="btn" href="https://github.com/abyyworld/semantic-mapping"><i class="fa-brands fa-github"></i> Code</a></div>
+      <img src="assets/media/say.jpg" alt="A VR room with a lamp on the floor next to a table, and the request: Put the lamp on the table" loading="lazy">
+      <div><p class="t">Say It Again</p>
+        <p>You ask a voice AI in VR for something, and it goes wrong without saying why. Do you blame yourself or the machine? An MSc study I built the system for and co-designed. Picture: an invented example, not a study task.</p>
+        <a class="btn" href="https://github.com/abyyworld/say-it-again"><i class="fa-brands fa-github"></i> Code</a></div>
     </div>
 
     <p class="cat" style="margin-top:40px">More robotics</p>
     <ul class="list">
+      <li><a href="https://github.com/abyyworld/ros2-grasp-latency">Real-time ROS 2 perception</a> <span>one camera-to-arm pipeline built in C++ and in Python; the C++ node keeps every frame at 30 Hz</span></li>
+      <li><a href="https://github.com/abyyworld/semantic-mapping">Correlated errors in 3D semantic maps</a> <span>why a less accurate labeller can build the better map</span></li>
       <li><a href="https://github.com/abyyworld/language-to-robot-actions">Language to robot actions, verified</a> <span>an LLM plans, and a verifier rejects steps the arm cannot reach</span></li>
-      <li><a href="https://github.com/abyyworld/Simulated-grasping">Learning to grasp without labels</a> <span>grasping learned from the simulator's own trial and error</span></li>
       <li>Robot dog football <span>two simulated Unitree robot dogs that learn to walk, find the ball and localise</span></li>
       <li><a href="https://github.com/abyyworld/robot-eval-toolkit">Robot evaluation toolkit</a> <span>runs two robot policies on the same seeded scenarios and compares them</span></li>
       <li><a href="https://github.com/abyyworld/meta-aria-2-glasses-vision">Aria glasses perception</a> <span>detects hands and devices in Meta Project Aria Gen 2 video</span></li>
       <li><a href="https://github.com/abyyworld/Drone-visualisation-training">On-device drone inspection</a> <span>people detection on the drone's handheld controller</span></li>
-    </ul>
-    <p class="cat">Human-AI interaction and XR</p>
-    <ul class="list">
-      <li><a href="https://github.com/abyyworld/say-it-again">Say It Again</a> <span>who gets the blame when a voice-driven AI makes a mistake in VR</span></li>
-      <li><a href="https://github.com/abyyworld/indoor-llm">LLM-designed emotional VR rooms</a> <span>can an LLM design a room that makes you feel calm</span></li>
     </ul>
   </div>
 </div></section>
@@ -287,6 +296,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
   <div><h1>News</h1></div>
   <div>
     <ul class="news">
+      <li><time>Dec 2026</time><span>Built <a href="https://github.com/abyyworld/orchestra-project">Ribota</a> alone in a day at the Orchestra Hackathon, Entrepreneurs First, London: a home robot that rings its owner when it is not sure.</span></li>
       <li><time>Nov 2026</time><span>Competed at the Reality Check robotics hackathon in London with team Sim2Real Squad, building a model-based MuJoCo pipeline for simulated UR12e fastener tasks; placed 5th of 20 teams.</span></li>
       <li><time>Sep 2026</time><span>Joined the <a href="https://extremeroboticslab.org/">Extreme Robotics Lab</a> as a Research Assistant, working with Cesar Contreras.</span></li>
       <li><time>Sep 2026</time><span>Released two robotics studies: real-time ROS 2 perception in C++, and how much the random seed alone moves grasp-learning results in MuJoCo.</span></li>
