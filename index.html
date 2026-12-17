@@ -17,6 +17,7 @@
 :root[data-theme=dark]{--bg:#181a1b;--text:#e1e1e1;--muted:#9aa0a6;--rule:#2d3134;--link:#79aef2;--nav:#1e2022;--soft:#202325}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media (max-width:900px){html{scroll-padding-top:110px}}
 body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 Roboto,system-ui,sans-serif}
 a{color:var(--link);text-decoration:none} a:hover{text-decoration:underline}
 .container{max-width:1140px;margin:0 auto;padding:0 24px}
@@ -87,12 +88,27 @@ section h1{font:300 40px/1.15 Montserrat,sans-serif;margin:0}
 .contact{list-style:none;margin:0;padding:0}.contact li{display:grid;grid-template-columns:30px 1fr;margin:0 0 12px}.contact i{color:var(--muted);margin-top:5px}
 footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);font-size:14px;text-align:center}
 
+#news details summary{cursor:pointer;color:var(--link);font-size:15px;margin:4px 0 10px;list-style:none}
+#news details summary::-webkit-details-marker{display:none}
+#news details[open] summary{display:none}
+
 @media (max-width:900px){
-  .navbar ul{display:none}
-  .navbar .container{justify-content:space-between}
+  /* Section links stay on the phone, as a second row that scrolls sideways if it must. */
+  .navbar .container{flex-wrap:wrap;height:auto;gap:0;padding-top:12px}
+  .brand{flex:1}
+  .navbar ul{order:3;flex:0 0 100%;justify-content:space-between;gap:10px;overflow-x:auto;padding:12px 0 12px;scrollbar-width:none}
+  .navbar ul li.cv{display:none} /* the CV icon sits under the photo */
+  .navbar ul::-webkit-scrollbar{display:none}
+  .navbar ul a{white-space:nowrap;font-size:14px}
+  /* Portrait beside the name, not above it, so the bio starts on the first screen. */
+  .portrait{display:grid;grid-template-columns:96px 1fr;gap:6px 18px;align-items:center;text-align:left}
+  .portrait img{width:96px;height:96px}
+  .portrait h2{margin:0 0 4px;font-size:23px}
+  .portrait .r{font-size:15px}
+  .icons{grid-column:1/-1;justify-content:flex-start;margin-top:8px}
+  .news li{grid-template-columns:72px 1fr;gap:10px}
   .about,section .grid{grid-template-columns:1fr;gap:28px}
   .about{padding-top:36px}
-  .portrait img{width:140px;height:140px}
   .cols{grid-template-columns:1fr;gap:20px}
   section{padding:40px 0}
   section h1{font-size:32px}
@@ -106,12 +122,12 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
 <nav class="navbar"><div class="container">
   <a class="brand" href="#">Akbar Juraev</a>
   <ul>
-    <li><a href="#manuscripts">Manuscripts</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#experience">Experience</a></li>
     <li><a href="#news">News</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#manuscripts">Papers</a></li>
+    <li><a href="#experience">Experience</a></li>
     <li><a href="#contact">Contact</a></li>
-    <li><a href="assets/Akbar_Juraev_CV.pdf">CV</a></li>
+    <li class="cv"><a href="assets/Akbar_Juraev_CV.pdf">CV</a></li>
   </ul>
   <button class="theme" id="theme" type="button" aria-label="Switch dark mode"><i class="fa-solid fa-moon"></i></button>
 </div></nav>
@@ -121,8 +137,10 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
 <div class="about">
   <div class="portrait">
     <img src="assets/photo.jpg" alt="Akbar Juraev">
-    <h2>Akbar Juraev</h2>
-    <div class="r">Robotics and Haptics Researcher<br>Artificial Intelligence &amp; Computer Science<br><a href="https://www.birmingham.ac.uk/">University of Birmingham</a></div>
+    <div>
+      <h2>Akbar Juraev</h2>
+      <div class="r">Robotics and Haptics Researcher<br>Artificial Intelligence &amp; Computer Science<br><a href="https://www.birmingham.ac.uk/">University of Birmingham</a></div>
+    </div>
     <div class="icons">
       <a href="mailto:annolieberto@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
       <a href="assets/Akbar_Juraev_CV.pdf" aria-label="CV"><i class="ai ai-cv"></i></a>
@@ -155,29 +173,26 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
   </div>
 </div>
 
-<section id="manuscripts"><div class="grid">
-  <div><h1>Manuscripts</h1></div>
+
+
+<section id="news"><div class="grid">
+  <div><h1>What&rsquo;s new</h1></div>
   <div>
-    <div class="pub">
-      <div class="t">Omni-Connect: Gesture-Driven Cross-Device Interaction</div>
-      <div class="a"><b>Akbar Juraev</b>, Eyal Ofek, Daniele Giunchi, Massimiliano Di Luca</div>
-      <div class="v">First author &middot; in preparation, targeting ACM UIST 2027</div>
-    </div>
-    <div class="pub">
-      <div class="t">Worlds That Think With Us: Always-On Agentic XR Needs a Runtime Contract</div>
-      <div class="a">With Daniele Giunchi</div>
-      <div class="v">Co-author &middot; in revision</div>
-    </div>
-    <div class="pub">
-      <div class="t">HapticJND: An Open Meta-Analysis of Human Force and Stiffness Discrimination Thresholds</div>
-      <div class="v">In preparation, targeting IEEE World Haptics 2027</div>
-    </div>
+    <ul class="news">
+      <li><time>Dec 2026</time><span>Built <a href="https://github.com/abyyworld/orchestra-project">Ribota</a> alone in a day at the Orchestra Hackathon, Entrepreneurs First, London: a home robot that rings its owner when it is not sure.</span></li>
+      <li><time>Nov 2026</time><span>Competed at the Reality Check robotics hackathon in London with team Sim2Real Squad, building a model-based MuJoCo pipeline for simulated UR12e fastener tasks; placed 5th of 20 teams.</span></li>
+      <li><time>Sep 2026</time><span>Joined the <a href="https://extremeroboticslab.org/">Extreme Robotics Lab</a> as a Research Assistant, working with Cesar Contreras.</span></li>
+      </ul><details><summary>All news</summary><ul class="news">
+      <li><time>Sep 2026</time><span>Released two robotics studies: real-time ROS 2 perception in C++, and how much the random seed alone moves grasp-learning results in MuJoCo.</span></li>
+      <li><time>Jun 2026</time><span>Joined Drone EduTrain (venture-backed, UzCombinator Season 2) as Robotics &amp; Software Engineer.</span></li>
+      <li><time>May 2026</time><span>Joined the <a href="https://virtualrealitylab.netlify.app">Virtual Reality Lab</a> as a Research Assistant.</span></li>
+      </ul></details>
   </div>
 </div></section>
-
 <section id="projects"><div class="grid">
   <div><h1>Projects</h1><p class="lead">Robots, touch and the people who use them.</p></div>
   <div>
+    <p class="cat">Robotics and touch</p>
     <div class="project">
       <video src="assets/media/roomcall.mp4" autoplay muted loop playsinline preload="metadata"></video>
       <div><p class="t">RoomCall</p>
@@ -244,7 +259,25 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
     </ul>
   </div>
 </div></section>
-
+<section id="manuscripts"><div class="grid">
+  <div><h1>Papers</h1></div>
+  <div>
+    <div class="pub">
+      <div class="t">Omni-Connect: Gesture-Driven Cross-Device Interaction</div>
+      <div class="a"><b>Akbar Juraev</b>, Eyal Ofek, Daniele Giunchi, Massimiliano Di Luca</div>
+      <div class="v">First author &middot; in preparation, targeting ACM UIST 2027</div>
+    </div>
+    <div class="pub">
+      <div class="t">Worlds That Think With Us: Always-On Agentic XR Needs a Runtime Contract</div>
+      <div class="a">With Daniele Giunchi</div>
+      <div class="v">Co-author &middot; in revision</div>
+    </div>
+    <div class="pub">
+      <div class="t">HapticJND: An Open Meta-Analysis of Human Force and Stiffness Discrimination Thresholds</div>
+      <div class="v">In preparation, targeting IEEE World Haptics 2027</div>
+    </div>
+  </div>
+</div></section>
 <section id="experience"><div class="grid">
   <div><h1>Experience</h1></div>
   <div>
@@ -261,7 +294,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
       <div class="o">With Eyal Ofek, Daniele Giunchi and Max Di Luca</div>
       <ul>
         <li>First author on Omni-Connect: built the hand-gesture pipeline on Meta Project Aria Gen 2 glasses and a real-time WebSocket-to-UDP bridge with automatic reconnection, so a gesture moves content between laptop, phone and tablet; ran the user study and did the analysis.</li>
-        <li>Built VR study software deployed on Meta Quest headsets (task scenes, condition management, real-time event logging) and ran participant sessions; wrote the ethics and exclusion protocol for an MSc user study and ran its pilot sessions.</li>
+        <li>Built VR study software deployed on Meta Quest headsets (task scenes, condition management, real-time event logging) and ran participant sessions.</li>
       </ul></div>
     <div class="exp"><div class="t">Robotics &amp; Software Engineer</div>
       <div class="o">Drone EduTrain, venture-backed, winner of UzCombinator Season 2 &middot; Jun 2026 to present</div>
@@ -291,19 +324,6 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
   </div>
 </div></section>
 
-<section id="news"><div class="grid">
-  <div><h1>News</h1></div>
-  <div>
-    <ul class="news">
-      <li><time>Dec 2026</time><span>Built <a href="https://github.com/abyyworld/orchestra-project">Ribota</a> alone in a day at the Orchestra Hackathon, Entrepreneurs First, London: a home robot that rings its owner when it is not sure.</span></li>
-      <li><time>Nov 2026</time><span>Competed at the Reality Check robotics hackathon in London with team Sim2Real Squad, building a model-based MuJoCo pipeline for simulated UR12e fastener tasks; placed 5th of 20 teams.</span></li>
-      <li><time>Sep 2026</time><span>Joined the <a href="https://extremeroboticslab.org/">Extreme Robotics Lab</a> as a Research Assistant, working with Cesar Contreras.</span></li>
-      <li><time>Sep 2026</time><span>Released two robotics studies: real-time ROS 2 perception in C++, and how much the random seed alone moves grasp-learning results in MuJoCo.</span></li>
-      <li><time>Jun 2026</time><span>Joined Drone EduTrain (venture-backed, UzCombinator Season 2) as Robotics &amp; Software Engineer.</span></li>
-      <li><time>May 2026</time><span>Joined the <a href="https://virtualrealitylab.netlify.app">Virtual Reality Lab</a> as a Research Assistant.</span></li>
-    </ul>
-  </div>
-</div></section>
 
 <section id="contact"><div class="grid">
   <div><h1>Contact</h1></div>
