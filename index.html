@@ -61,18 +61,25 @@ section h1{font:300 40px/1.15 Montserrat,sans-serif;margin:0}
 .pub .a{margin-top:4px} .pub .a b{font-weight:500}
 .pub .v{color:var(--muted);font-style:italic}
 
-.project{display:grid;grid-template-columns:240px 1fr;gap:24px;padding:0 0 28px;margin-bottom:28px;border-bottom:1px solid var(--rule)}
-.project:last-child{border-bottom:0;margin-bottom:0}
-.project video,.project img{width:240px;aspect-ratio:16/10;object-fit:cover;border-radius:4px;background:var(--soft);display:block}
-.project img.chart{object-fit:contain;background:#fff;border:1px solid var(--rule)}
+.hero{margin:0 0 36px}
+.hero video{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:6px;background:var(--soft);display:block;margin-bottom:16px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:36px 28px;margin:0 0 40px}
+.card{display:flex;flex-direction:column}
+.card video,.card img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:6px;background:var(--soft);display:block;margin-bottom:12px}
+.hero .t,.card .t{font:500 18px/1.35 Montserrat,sans-serif;margin:0 0 6px}
+.hero .t{font-size:21px}
+.hero p,.card p{margin:0 0 12px}
+.card p{font-size:16px;line-height:1.55}
+.foot{display:flex;align-items:center;gap:12px;margin-top:auto}
+.foot .btn{flex:none}
+.foot span{color:var(--muted);font-size:13px;line-height:1.35}
 .exp .d{font-size:15px;margin-top:2px}
-.project .t{font:500 18px/1.35 Montserrat,sans-serif;margin:0 0 6px}
-.project p{margin:0 0 8px}
 .btn{display:inline-block;font:500 13px/1 Montserrat,sans-serif;border:1px solid var(--link);color:var(--link);border-radius:4px;padding:6px 10px}
 .btn:hover{background:var(--link);color:var(--bg);text-decoration:none}
 
-.cat{font:500 16px/1.3 Montserrat,sans-serif;margin:22px 0 6px} .cat:first-child{margin-top:0}
-.list{margin:0;padding-left:20px} .list li{margin:3px 0}
+.cat{font:500 18px/1.3 Montserrat,sans-serif;margin:28px 0 8px} .cat:first-child{margin-top:0}
+.list{margin:0;padding-left:20px} .list li{margin:7px 0}
+.list b{font-weight:500}
 .list span{color:var(--muted)}
 
 .exp{margin:0 0 20px}
@@ -112,8 +119,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
   .cols{grid-template-columns:1fr;gap:20px}
   section{padding:40px 0}
   section h1{font-size:32px}
-  .project{grid-template-columns:1fr;gap:12px}
-  .project video,.project img{width:100%}
+  .cards{grid-template-columns:1fr;gap:32px}
 }
 </style>
 </head>
@@ -192,67 +198,53 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
 <section id="projects"><div class="grid">
   <div><h1>Projects</h1><p class="lead">Robots, touch and the people who use them.</p></div>
   <div>
-    <p class="cat">Robotics and touch</p>
-    <div class="project">
-      <video src="assets/media/roomcall.mp4" autoplay muted loop playsinline preload="metadata"></video>
-      <div><p class="t">RoomCall</p>
-        <p>Step inside a real room together on a video call. Scan a room with a phone, send one link, and everyone lands in it. Objects are cut out of the scan, so people can grab them and throw them, and one physics simulation runs for everyone. Ready in 2 seconds, photoreal in 10.</p></div>
+    <div class="hero">
+      <video src="assets/media/hackathon-wide.mp4" autoplay muted loop playsinline preload="metadata" aria-label="A simulated robot arm seating a bolt in a fixture, then picking up a nut"></video>
+      <p class="t">Robot Arm That Fastens Bolts and Nuts</p>
+      <p>Our pipeline for a simulated UR12e arm checks every grasp before it moves on, and a safety guard cut peak contact force from 663 N to under the 150 N stop limit. Built with Komiljon Kosimov and Shohjahon Jonuzokov; 5th of 20 teams at the Reality Check hackathon, London.</p>
+      <div class="foot"><a class="btn" href="https://github.com/abyyworld/sim2real-squad-policy"><i class="fa-brands fa-github"></i> Code</a><span>Clip: a re-run in the organisers' simulator</span></div>
     </div>
-    <div class="project">
-      <img src="assets/media/roomcall-chair.jpg" alt="A scanned room in RoomCall with a chair lifted off the floor" loading="lazy">
-      <div><p class="t">Haptic Perception of AI Physics Errors</p>
-        <p>Do people notice when a scanned digital twin of their own room gets object weight and friction wrong, and does touch make those errors easier or harder to spot? The study runs on RoomCall. Haptic conditions use controller vibration and a Grabity-style handheld weight display. Ethics approved and pre-registration drafted; data collection planned.</p></div>
-    </div>
-    <div class="project">
-      <img class="chart" src="assets/media/slip.png" alt="Slip control demonstrator in simulation mode" loading="lazy">
-      <div><p class="t">Slip-Sensing Grip Control</p>
-        <p>A low-cost retrofit slip sensor for a Robotiq gripper: two optical sensors at the fingertips measure slip speed, and a PI controller tightens the grip in capped steps until slip stops. Krithik Raj built the demonstrator in the Extreme Robotics Lab; I tested it on the lab's real UR10e cell, demoed it to the lab's researchers, wrote trial and analysis tooling, and worked to bring it to other arms with Franka Panda and KUKA LBR profiles. Screenshot: the control interface in simulation mode.</p></div>
-    </div>
-    <div class="project">
-      <video src="assets/media/hackathon.mp4" autoplay muted loop playsinline preload="metadata"></video>
-      <div><p class="t">Robot Arm That Fastens Bolts and Nuts</p>
-        <p>Built with Komiljon Kosimov and Shohjahon Jonuzokov at the Reality Check hackathon (London, Nov 2026): a model-based pipeline for a simulated UR12e arm, with a MuJoCo twin of the cell and scripted motions gated by grasp and seat checks. The team's safety guard on every command cut peak contact force in the organisers' simulator from 663 N to under the 150 N protective-stop limit, and the team placed 5th of 20 and presented the pipeline to the judges and investors at the final. Clip: a local re-run of the team's pipeline in the organisers' simulator, seating a bolt and a nut in the fixture, then placing a bolt in the tray.</p>
-        <a class="btn" href="https://github.com/abyyworld/sim2real-squad-policy"><i class="fa-brands fa-github"></i> Code</a></div>
-    </div>
-    <div class="project">
-      <video src="assets/media/correction.mp4" autoplay muted loop playsinline preload="metadata"></video>
-      <div><p class="t">When Should a Human Correct a Robot?</p>
-        <p>When a robot gets something wrong, should a person step in where the failure first shows, or go back to its cause? A MuJoCo test bench compares four ways of correcting a robot arm, with a scripted expert as supervisor. Now being repeated over five training seeds.</p>
-        <a class="btn" href="https://github.com/abyyworld/Interactive-correction-for-manipulation"><i class="fa-brands fa-github"></i> Code</a></div>
-    </div>
-    <div class="project">
-      <img src="assets/media/ribota.jpg" alt="A home robot with its hand up, next to the phone screen it is calling" loading="lazy">
-      <div><p class="t">Ribota: A Home Robot That Asks</p>
-        <p>When a home robot is not sure, it stops, puts its hand up and rings its owner. The owner answers in a few seconds and can share that answer, so other homes learn it too. Built alone in one day at the Orchestra Hackathon, Entrepreneurs First, London, with simulated homes. Picture: a redesign made after the hackathon.</p>
-        <a class="btn" href="https://annolieberto--handup-web.us-east.modal.run"><i class="fa-solid fa-play"></i> Demo</a></div>
-    </div>
-    <div class="project">
-      <video src="assets/media/grasping.mp4" autoplay muted loop playsinline preload="metadata"></video>
-      <div><p class="t">Learning to Grasp Without Labels</p>
-        <p>A network that looks at one depth image and scores where to grip, learned from the simulator's own trial and error. Training on 32x the data, the random seed alone shifted the benchmark more than doubling the data did, so grasp comparisons need multiple seeds.</p>
-        <a class="btn" href="https://github.com/abyyworld/Simulated-grasping"><i class="fa-brands fa-github"></i> Code</a></div>
+    <div class="cards">
+      <div class="card">
+        <video src="assets/media/correction.mp4" autoplay muted loop playsinline preload="metadata" aria-label="A simulated robot arm working at a table"></video>
+        <p class="t">When Should a Human Correct a Robot?</p>
+        <p>Should a person step in where a failure first shows, or go back to its cause? A test bench that compares four ways of correcting a robot arm.</p>
+        <div class="foot"><a class="btn" href="https://github.com/abyyworld/Interactive-correction-for-manipulation"><i class="fa-brands fa-github"></i> Code</a><span>In simulation</span></div>
+      </div>
+      <div class="card">
+        <img src="assets/media/ribota.jpg" alt="A home robot with its hand up, next to the phone screen it is calling" loading="lazy">
+        <p class="t">Ribota: A Home Robot That Asks</p>
+        <p>When it is not sure, it stops, puts its hand up and rings its owner. Built alone in one day at the Orchestra Hackathon, London.</p>
+        <div class="foot"><a class="btn" href="https://annolieberto--handup-web.us-east.modal.run"><i class="fa-solid fa-play"></i> Demo</a><span>Simulated homes; picture is a later redesign</span></div>
+      </div>
+      <div class="card">
+        <img src="assets/media/say-it-again.jpg" alt="The VR scene from the study: a campfire in a clearing with a white ball and a white cube in front of it" loading="lazy">
+        <p class="t">Say It Again</p>
+        <p>A voice AI in VR gets it wrong without saying why. Do you blame yourself or the machine? An MSc study I built the system for and co-designed.</p>
+        <div class="foot"><a class="btn" href="https://github.com/abyyworld/say-it-again"><i class="fa-brands fa-github"></i> Code</a><span>A render of the VR scene</span></div>
+      </div>
+      <div class="card">
+        <img src="assets/media/vr-rooms.jpg" alt="The same VR room in four colours and materials" loading="lazy">
+        <p class="t">LLM-Designed Affective VR Rooms</p>
+        <p>Can a language model design a room that makes you feel calm? It picks the colour, material, roughness and light.</p>
+        <div class="foot"><a class="btn" href="https://github.com/abyyworld/indoor-llm"><i class="fa-brands fa-github"></i> Code</a><span>Four looks, set by hand as examples</span></div>
+      </div>
     </div>
 
-    <p class="cat" style="margin-top:40px">Human-AI interaction and XR</p>
-    <div class="project">
-      <img src="assets/media/vr-rooms.jpg" alt="The same VR room in four colours and materials" loading="lazy">
-      <div><p class="t">LLM-Designed Affective VR Rooms</p>
-        <p>Can a language model design a room that makes you feel calm? It picks the colour, material, roughness and light. Picture: four looks of the same room, set by hand as examples.</p>
-        <a class="btn" href="https://github.com/abyyworld/indoor-llm"><i class="fa-brands fa-github"></i> Code</a></div>
-    </div>
-    <div class="project">
-      <img src="assets/media/say-it-again.jpg" alt="The VR scene from the study: a campfire in a clearing with a white ball and a white cube in front of it" loading="lazy">
-      <div><p class="t">Say It Again</p>
-        <p>You ask a voice AI in VR for something, and it goes wrong without saying why. Do you blame yourself or the machine? An MSc study I built the system for and co-designed. Picture: a render of the study's VR scene.</p>
-        <a class="btn" href="https://github.com/abyyworld/say-it-again"><i class="fa-brands fa-github"></i> Code</a></div>
-    </div>
-
-    <p class="cat" style="margin-top:40px">More robotics</p>
+    <p class="cat">Touch and shared rooms</p>
     <ul class="list">
+      <li><b>RoomCall</b> <span>scan a room with a phone, send one link, and everyone on the call can walk in and pick things up</span></li>
+      <li><b>Haptic perception of AI physics errors</b> <span>do people notice when a scanned room gets weight and friction wrong, and does touch help? Study in preparation, run on RoomCall</span></li>
+      <li><b>Slip-sensing grip control</b> <span>a gripper that tightens when it feels slip, built by Krithik Raj; I tested it on the lab's real UR10e, details under <a href="#experience">Experience</a></span></li>
+    </ul>
+
+    <p class="cat">Robot learning and perception</p>
+    <ul class="list">
+      <li><a href="https://github.com/abyyworld/Simulated-grasping">Learning to grasp without labels</a> <span>scores where to grip from one depth image, and shows why grasp comparisons need several random seeds</span></li>
       <li><a href="https://github.com/abyyworld/ros2-grasp-latency">Real-time ROS 2 perception</a> <span>one camera-to-arm pipeline built in C++ and in Python; the C++ node keeps every frame at 30 Hz</span></li>
       <li><a href="https://github.com/abyyworld/semantic-mapping">Correlated errors in 3D semantic maps</a> <span>why a less accurate labeller can build the better map</span></li>
       <li><a href="https://github.com/abyyworld/language-to-robot-actions">Language to robot actions, verified</a> <span>an LLM plans, and a verifier rejects steps the arm cannot reach</span></li>
-      <li>Robot dog football <span>two simulated Unitree robot dogs that learn to walk, find the ball and localise</span></li>
+      <li><b>Robot dog football</b> <span>two simulated Unitree robot dogs that learn to walk, find the ball and localise</span></li>
       <li><a href="https://github.com/abyyworld/robot-eval-toolkit">Robot evaluation toolkit</a> <span>runs two robot policies on the same seeded scenarios and compares them</span></li>
       <li><a href="https://github.com/abyyworld/meta-aria-2-glasses-vision">Aria glasses perception</a> <span>detects hands and devices in Meta Project Aria Gen 2 video</span></li>
       <li><a href="https://github.com/abyyworld/Drone-visualisation-training">On-device drone inspection</a> <span>people detection on the drone's handheld controller</span></li>
