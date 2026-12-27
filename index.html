@@ -62,17 +62,12 @@ section h1{font:300 40px/1.15 Montserrat,sans-serif;margin:0}
 .pub .a{margin-top:4px} .pub .a b{font-weight:500}
 .pub .v{color:var(--muted);font-style:italic}
 
-.feature{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:36px;align-items:center;margin:28px 0 48px}
-.feature video{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:var(--soft);display:block}
-.feature h2,.card h2{font:500 18px/1.35 Montserrat,sans-serif;margin:0 0 8px}
-.feature h2{font-size:23px;line-height:1.25;margin-bottom:12px}
-.feature p{margin:0 0 12px;font-size:16px;line-height:1.55}
-.feature .foot{margin-top:18px}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px;margin:0 0 48px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 32px;margin:28px 0 52px}
 .card{display:flex;flex-direction:column}
 .card video,.card img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:var(--soft);display:block;margin-bottom:14px}
+.card h2{font:500 19px/1.35 Montserrat,sans-serif;margin:0 0 8px}
 .card p{margin:0 0 14px;font-size:16px;line-height:1.55}
-.feature p,.card p,.more span{text-wrap:pretty}
+.card p,.more span{text-wrap:pretty}
 .foot{display:flex;align-items:center;gap:12px;margin-top:auto}
 .foot .btn{flex:none}
 .foot span{color:var(--muted);font-size:13px;line-height:1.35}
@@ -121,7 +116,6 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
   .cols{grid-template-columns:1fr;gap:20px}
   section{padding:40px 0}
   section h1{font-size:32px}
-  .feature{grid-template-columns:1fr;gap:18px;margin:20px 0 36px}
   .cards,.more{grid-template-columns:1fr}
   .cards{gap:32px;margin-bottom:36px}
 }
@@ -201,22 +195,18 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
 </div></section>
 <section id="projects">
   <h1>Projects</h1>
-  <div class="feature">
-    <video src="assets/media/bolt-and-nut.mp4" poster="assets/media/bolt-and-nut.jpg" autoplay muted loop playsinline preload="metadata" aria-label="A simulated robot arm picks up a small bolt, seats it in a blue fixture, then does the same with a nut"></video>
-    <div>
-      <h2>Robot arm that fastens bolts and nuts</h2>
-      <p>You give it an order. It finds the parts, picks each one up, checks its grip and seats it in the fixture.</p>
-      <p>Early versions pressed with up to 663 N in the simulator. The team got that under 150 N, the point where a real arm would stop itself.</p>
-      <p>5th of 20 teams at the Reality Check hackathon, London. Built with Komiljon Kosimov and Shohjahon Jonuzokov.</p>
-      <div class="foot"><a class="btn" href="https://github.com/abyyworld/sim2real-squad-policy"><i class="fa-brands fa-github"></i> Code</a><span>In simulation</span></div>
-    </div>
-  </div>
   <div class="cards">
     <div class="card">
-      <img src="assets/media/ribota.jpg" alt="A home robot with its hand up, standing among toys on the floor" loading="lazy">
+      <video src="assets/media/bolt-and-nut.mp4" poster="assets/media/bolt-and-nut.jpg" autoplay muted loop playsinline preload="metadata" aria-label="A simulated robot arm picks up a small bolt, seats it in a blue fixture, then does the same with a nut"></video>
+      <h2>Robot arm that fastens bolts and nuts</h2>
+      <p>It finds the parts, checks its grip and seats them. The team cut its peak force from 663 N to under 150 N, where a real arm would stop itself. 5th of 20 teams at the Reality Check hackathon, London, with Komiljon Kosimov and Shohjahon Jonuzokov.</p>
+      <div class="foot"><a class="btn" href="https://github.com/abyyworld/sim2real-squad-policy"><i class="fa-brands fa-github"></i> Code</a><span>In simulation</span></div>
+    </div>
+    <div class="card">
+      <video src="assets/media/ribota.mp4" poster="assets/media/ribota-clip.jpg" autoplay muted loop playsinline preload="metadata" aria-label="A home robot puts a red ball in a basket and leaves the toy cars on the floor"></video>
       <h2>Ribota: a home robot that asks</h2>
-      <p>When it isn&rsquo;t sure, it stops, puts its hand up and rings its owner. Built alone in one day at the Orchestra Hackathon, London; the picture is a later redesign.</p>
-      <div class="foot"><a class="btn" href="https://annolieberto--handup-web.us-east.modal.run"><i class="fa-solid fa-play"></i> Demo</a><span>Simulated homes</span></div>
+      <p>Should it tidy the toy cars, or is your kid still playing? When it isn&rsquo;t sure, it stops and rings you, then remembers your answer. First version built alone in one day at the Orchestra Hackathon, London.</p>
+      <div class="foot"><a class="btn" href="https://annolieberto--handup-web.us-east.modal.run"><i class="fa-solid fa-play"></i> Demo</a><span>Simulated homes, animated robot</span></div>
     </div>
     <div class="card">
       <video src="assets/media/python-cpp.mp4" poster="assets/media/python-cpp.jpg" autoplay muted loop playsinline preload="none" aria-label="Two simulated robot arms play whack-a-mole, one run by Python and one by C++"></video>
