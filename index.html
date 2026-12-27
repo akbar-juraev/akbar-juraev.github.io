@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Akbar Juraev</title>
 <meta name="description" content="Akbar Juraev, robotics and haptics researcher at the University of Birmingham: touch, in people and in robots.">
+<link rel="canonical" href="https://www.akbarjuraev.com/">
 <link rel="icon" href="assets/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -61,15 +62,17 @@ section h1{font:300 40px/1.15 Montserrat,sans-serif;margin:0}
 .pub .a{margin-top:4px} .pub .a b{font-weight:500}
 .pub .v{color:var(--muted);font-style:italic}
 
-.hero{margin:0 0 36px}
-.hero video{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:6px;background:var(--soft);display:block;margin-bottom:16px}
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:36px 28px;margin:0 0 40px}
+.feature{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:36px;align-items:center;margin:28px 0 48px}
+.feature video{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:var(--soft);display:block}
+.feature h2,.card h2{font:500 18px/1.35 Montserrat,sans-serif;margin:0 0 8px}
+.feature h2{font-size:23px;line-height:1.25;margin-bottom:12px}
+.feature p{margin:0 0 12px;font-size:16px;line-height:1.55}
+.feature .foot{margin-top:18px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px;margin:0 0 48px}
 .card{display:flex;flex-direction:column}
-.card video,.card img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:6px;background:var(--soft);display:block;margin-bottom:12px}
-.hero .t,.card .t{font:500 18px/1.35 Montserrat,sans-serif;margin:0 0 6px}
-.hero .t{font-size:21px}
-.hero p,.card p{margin:0 0 12px}
-.card p{font-size:16px;line-height:1.55}
+.card video,.card img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:var(--soft);display:block;margin-bottom:14px}
+.card p{margin:0 0 14px;font-size:16px;line-height:1.55}
+.feature p,.card p,.more span{text-wrap:pretty}
 .foot{display:flex;align-items:center;gap:12px;margin-top:auto}
 .foot .btn{flex:none}
 .foot span{color:var(--muted);font-size:13px;line-height:1.35}
@@ -77,10 +80,9 @@ section h1{font:300 40px/1.15 Montserrat,sans-serif;margin:0}
 .btn{display:inline-block;font:500 13px/1 Montserrat,sans-serif;border:1px solid var(--link);color:var(--link);border-radius:4px;padding:6px 10px}
 .btn:hover{background:var(--link);color:var(--bg);text-decoration:none}
 
-.cat{font:500 18px/1.3 Montserrat,sans-serif;margin:28px 0 8px} .cat:first-child{margin-top:0}
-.list{margin:0;padding-left:20px} .list li{margin:7px 0}
-.list b{font-weight:500}
-.list span{color:var(--muted)}
+.more{list-style:none;margin:0 0 28px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:20px 48px}
+.more a,.more b{display:block;font:500 16px/1.4 Montserrat,sans-serif}
+.more span{display:block;color:var(--muted);font-size:15px;line-height:1.5;margin-top:3px}
 
 .exp{margin:0 0 20px}
 .exp .t{font:500 18px/1.35 Montserrat,sans-serif}
@@ -119,7 +121,9 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
   .cols{grid-template-columns:1fr;gap:20px}
   section{padding:40px 0}
   section h1{font-size:32px}
-  .cards{grid-template-columns:1fr;gap:32px}
+  .feature{grid-template-columns:1fr;gap:18px;margin:20px 0 36px}
+  .cards,.more{grid-template-columns:1fr}
+  .cards{gap:32px;margin-bottom:36px}
 }
 </style>
 </head>
@@ -195,62 +199,50 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
       </ul></details>
   </div>
 </div></section>
-<section id="projects"><div class="grid">
-  <div><h1>Projects</h1><p class="lead">Robots, touch and the people who use them.</p></div>
-  <div>
-    <div class="hero">
-      <video src="assets/media/hackathon-wide.mp4" autoplay muted loop playsinline preload="metadata" aria-label="A simulated robot arm seating a bolt in a fixture, then picking up a nut"></video>
-      <p class="t">Robot Arm That Fastens Bolts and Nuts</p>
-      <p>Our pipeline for a simulated UR12e arm checks every grasp before it moves on, and a safety guard cut peak contact force from 663 N to under the 150 N stop limit. Built with Komiljon Kosimov and Shohjahon Jonuzokov; 5th of 20 teams at the Reality Check hackathon, London.</p>
-      <div class="foot"><a class="btn" href="https://github.com/abyyworld/sim2real-squad-policy"><i class="fa-brands fa-github"></i> Code</a><span>Clip: a re-run in the organisers' simulator</span></div>
+<section id="projects">
+  <h1>Projects</h1>
+  <div class="feature">
+    <video src="assets/media/bolt-and-nut.mp4" poster="assets/media/bolt-and-nut.jpg" autoplay muted loop playsinline preload="metadata" aria-label="A simulated robot arm picks up a small bolt, seats it in a blue fixture, then does the same with a nut"></video>
+    <div>
+      <h2>Robot arm that fastens bolts and nuts</h2>
+      <p>You give it an order. It finds the parts, picks each one up, checks its grip and seats it in the fixture.</p>
+      <p>Early versions pressed with up to 663 N in the simulator. The team got that under 150 N, the point where a real arm would stop itself.</p>
+      <p>5th of 20 teams at the Reality Check hackathon, London. Built with Komiljon Kosimov and Shohjahon Jonuzokov.</p>
+      <div class="foot"><a class="btn" href="https://github.com/abyyworld/sim2real-squad-policy"><i class="fa-brands fa-github"></i> Code</a><span>In simulation</span></div>
     </div>
-    <div class="cards">
-      <div class="card">
-        <video src="assets/media/correction.mp4" autoplay muted loop playsinline preload="metadata" aria-label="A simulated robot arm working at a table"></video>
-        <p class="t">When Should a Human Correct a Robot?</p>
-        <p>Should a person step in where a failure first shows, or go back to its cause? A test bench that compares four ways of correcting a robot arm.</p>
-        <div class="foot"><a class="btn" href="https://github.com/abyyworld/Interactive-correction-for-manipulation"><i class="fa-brands fa-github"></i> Code</a><span>In simulation</span></div>
-      </div>
-      <div class="card">
-        <img src="assets/media/ribota.jpg" alt="A home robot with its hand up, next to the phone screen it is calling" loading="lazy">
-        <p class="t">Ribota: A Home Robot That Asks</p>
-        <p>When it is not sure, it stops, puts its hand up and rings its owner. Built alone in one day at the Orchestra Hackathon, London.</p>
-        <div class="foot"><a class="btn" href="https://annolieberto--handup-web.us-east.modal.run"><i class="fa-solid fa-play"></i> Demo</a><span>Simulated homes; picture is a later redesign</span></div>
-      </div>
-      <div class="card">
-        <img src="assets/media/say-it-again.jpg" alt="The VR scene from the study: a campfire in a clearing with a white ball and a white cube in front of it" loading="lazy">
-        <p class="t">Say It Again</p>
-        <p>A voice AI in VR gets it wrong without saying why. Do you blame yourself or the machine? An MSc study I built the system for and co-designed.</p>
-        <div class="foot"><a class="btn" href="https://github.com/abyyworld/say-it-again"><i class="fa-brands fa-github"></i> Code</a><span>A render of the VR scene</span></div>
-      </div>
-      <div class="card">
-        <img src="assets/media/vr-rooms.jpg" alt="The same VR room in four colours and materials" loading="lazy">
-        <p class="t">LLM-Designed Affective VR Rooms</p>
-        <p>Can a language model design a room that makes you feel calm? It picks the colour, material, roughness and light.</p>
-        <div class="foot"><a class="btn" href="https://github.com/abyyworld/indoor-llm"><i class="fa-brands fa-github"></i> Code</a><span>Four looks, set by hand as examples</span></div>
-      </div>
-    </div>
-
-    <p class="cat">Touch and shared rooms</p>
-    <ul class="list">
-      <li><b>RoomCall</b> <span>scan a room with a phone, send one link, and everyone on the call can walk in and pick things up</span></li>
-      <li><b>Haptic perception of AI physics errors</b> <span>do people notice when a scanned room gets weight and friction wrong, and does touch help? Study in preparation, run on RoomCall</span></li>
-      <li><b>Slip-sensing grip control</b> <span>a gripper that tightens when it feels slip, built by Krithik Raj; I tested it on the lab's real UR10e, details under <a href="#experience">Experience</a></span></li>
-    </ul>
-
-    <p class="cat">Robot learning and perception</p>
-    <ul class="list">
-      <li><a href="https://github.com/abyyworld/Simulated-grasping">Learning to grasp without labels</a> <span>scores where to grip from one depth image, and shows why grasp comparisons need several random seeds</span></li>
-      <li><a href="https://github.com/abyyworld/ros2-grasp-latency">Real-time ROS 2 perception</a> <span>one camera-to-arm pipeline built in C++ and in Python; the C++ node keeps every frame at 30 Hz</span></li>
-      <li><a href="https://github.com/abyyworld/semantic-mapping">Correlated errors in 3D semantic maps</a> <span>why a less accurate labeller can build the better map</span></li>
-      <li><a href="https://github.com/abyyworld/language-to-robot-actions">Language to robot actions, verified</a> <span>an LLM plans, and a verifier rejects steps the arm cannot reach</span></li>
-      <li><b>Robot dog football</b> <span>two simulated Unitree robot dogs that learn to walk, find the ball and localise</span></li>
-      <li><a href="https://github.com/abyyworld/robot-eval-toolkit">Robot evaluation toolkit</a> <span>runs two robot policies on the same seeded scenarios and compares them</span></li>
-      <li><a href="https://github.com/abyyworld/meta-aria-2-glasses-vision">Aria glasses perception</a> <span>detects hands and devices in Meta Project Aria Gen 2 video</span></li>
-      <li><a href="https://github.com/abyyworld/Drone-visualisation-training">On-device drone inspection</a> <span>people detection on the drone's handheld controller</span></li>
-    </ul>
   </div>
-</div></section>
+  <div class="cards">
+    <div class="card">
+      <img src="assets/media/ribota.jpg" alt="A home robot with its hand up, standing among toys on the floor" loading="lazy">
+      <h2>Ribota: a home robot that asks</h2>
+      <p>When it isn&rsquo;t sure, it stops, puts its hand up and rings its owner. Built alone in one day at the Orchestra Hackathon, London; the picture is a later redesign.</p>
+      <div class="foot"><a class="btn" href="https://annolieberto--handup-web.us-east.modal.run"><i class="fa-solid fa-play"></i> Demo</a><span>Simulated homes</span></div>
+    </div>
+    <div class="card">
+      <video src="assets/media/python-cpp.mp4" poster="assets/media/python-cpp.jpg" autoplay muted loop playsinline preload="none" aria-label="Two simulated robot arms play whack-a-mole, one run by Python and one by C++"></video>
+      <h2>Python against C++ on one robot</h2>
+      <p>I wrote the same robot vision program twice and timed both in ROS 2. Here each arm plays whack-a-mole with the delays I measured.</p>
+      <div class="foot"><a class="btn" href="https://github.com/abyyworld/ros2-grasp-latency"><i class="fa-brands fa-github"></i> Code</a><span>Simulated game, real delays</span></div>
+    </div>
+    <div class="card">
+      <img src="assets/media/say-it-again.jpg" alt="The study scene in VR: a campfire in a clearing with a white ball and a white cube" loading="lazy">
+      <h2>Say It Again</h2>
+      <p>A voice AI in VR gets it wrong without saying why. Do you blame yourself or the machine? I built the system for this study and co-designed it.</p>
+      <div class="foot"><a class="btn" href="https://github.com/abyyworld/say-it-again"><i class="fa-brands fa-github"></i> Code</a><span>The VR scene</span></div>
+    </div>
+  </div>
+  <ul class="more">
+    <li><b>RoomCall</b><span>Scan a room with a phone, send one link, and everyone on the call can walk in and pick things up. The touch study I am preparing will run on it.</span></li>
+    <li><a href="https://github.com/abyyworld/Interactive-correction-for-manipulation">When should a human correct a robot?</a><span>Where the failure first shows, or back at its cause? Compares four ways of correcting a simulated arm.</span></li>
+    <li><b>Slip-sensing gripper</b><span>An Extreme Robotics Lab gripper that tightens when something slips. I ran it on the real UR10e arm and wrote the trial tooling.</span></li>
+    <li><a href="https://github.com/abyyworld/Simulated-grasping">Learning to grasp without labels</a><span>Scores where to grip from one RGB-D image, and shows why grasp comparisons need several random seeds.</span></li>
+    <li><a href="https://github.com/abyyworld/language-to-robot-actions">Language to robot actions</a><span>A language model writes the plan, and a checker refuses steps the arm cannot reach.</span></li>
+    <li><a href="https://github.com/abyyworld/indoor-llm">Rooms designed by a language model</a><span>Can it design a VR room that makes you feel calm? It picks the colour, material, roughness and light.</span></li>
+    <li><a href="https://github.com/abyyworld/semantic-mapping">Errors in 3D semantic maps</a><span>Why a less accurate labeller can build the better map.</span></li>
+    <li><a href="https://abyyworld.github.io/Drone-visualisation-training/">Drone inspection app</a><span>Finds people in drone video on the drone&rsquo;s own handheld, with no internet. Runs in your browser too.</span></li>
+  </ul>
+  <a class="btn" href="https://github.com/abyyworld"><i class="fa-brands fa-github"></i> All code on GitHub</a>
+</section>
 <section id="manuscripts"><div class="grid">
   <div><h1>Manuscripts</h1></div>
   <div>
@@ -264,10 +256,6 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
       <div class="a">With Daniele Giunchi</div>
       <div class="v">Co-author &middot; in revision</div>
     </div>
-    <div class="pub">
-      <div class="t">HapticJND: An Open Meta-Analysis of Human Force and Stiffness Discrimination Thresholds</div>
-      <div class="v">In preparation, targeting IEEE World Haptics 2027</div>
-    </div>
   </div>
 </div></section>
 <section id="experience"><div class="grid">
@@ -277,25 +265,26 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
       <div class="o">Extreme Robotics Lab, University of Birmingham &middot; Sep 2026 to present</div>
       <div class="o">With Cesar Contreras &middot; ROS 2, MoveIt, RViz</div>
       <ul>
-        <li>Tested a low-cost retrofit slip sensor on the lab's physical UR10e cell and demoed it to the lab's researchers: two optical sensors at the fingertips of a Robotiq gripper measure slip speed, and a PI controller tightens the grip in capped steps until slip stops.</li>
-        <li>Wrote trial and analysis tooling and fixes for the demonstrator Krithik Raj built, for a planned comparison against the cell's built-in wrist force/torque and gripper signals.</li>
-        <li>Worked to bring the controller to other arms, adding Franka Panda and KUKA LBR robot profiles with RViz models.</li>
+        <li>Ran a slip-sensing gripper on the lab's physical UR10e arm: two optical sensors at the fingertips feel slip, and a controller tightens the grip until it stops.</li>
+        <li>Worked on bringing it to other arms, the Franka Panda and KUKA LBR.</li>
+        <li>Wrote the tooling that runs and analyses the trials, and helped demo it to the lab's researchers.</li>
       </ul></div>
     <div class="exp"><div class="t">Research Assistant</div>
       <div class="o">Virtual Reality Lab, University of Birmingham &middot; May 2026 to present</div>
       <div class="o">With Eyal Ofek, Daniele Giunchi and Max Di Luca</div>
       <ul>
-        <li>First author on Omni-Connect: built the hand-gesture pipeline on Meta Project Aria Gen 2 glasses and a real-time WebSocket-to-UDP bridge with automatic reconnection, so a gesture moves content between laptop, phone and tablet; ran the user study and did the analysis.</li>
-        <li>Built VR study software deployed on Meta Quest headsets (task scenes, condition management, real-time event logging) and ran participant sessions.</li>
+        <li>First author on Omni-Connect: pick something up on your laptop with your hand and drop it on your phone or tablet.</li>
+        <li>Built the system on Meta's Project Aria Gen 2 glasses, ran two user studies with 20 people, did the analysis and wrote the paper.</li>
+        <li>Built the systems for two more VR studies: who people blame when a voice AI fails, and rooms an AI designs to make you feel a certain way.</li>
       </ul></div>
     <div class="exp"><div class="t">Robotics &amp; Software Engineer</div>
       <div class="o">Drone EduTrain, venture-backed, winner of UzCombinator Season 2 &middot; Jun 2026 to present</div>
       <div class="o">Tashkent (summer), then remote &middot; Python, PyTorch, LiteRT</div>
       <ul>
-        <li>Deployed the person detector on the drone's MK15 handheld controller with LiteRT, so the inspection app the company demos to investors runs with no network, as an Android build and an offline browser version.</li>
-        <li>Chose the detector by testing each on real flight video at the speed the MK15 actually runs it, and shipped the one that found the most people there.</li>
-        <li>Wrote tracking that keeps one identity per person across frames, so each person is counted once, and moved detection off the drawing loop so the interface stays responsive.</li>
-        <li>Working on wind turbine blade inspection: real-time crack and corrosion detection from drone video. In progress.</li>
+        <li>Shipped the drone inspection app the company demos to investors. It runs on the drone's own handheld with no internet.</li>
+        <li>Chose the detector by comparing models on real drone video, and built tracking that follows each person across frames.</li>
+        <li>Fly the outdoor test flights and decide whether a build ships.</li>
+        <li>Now working on spotting cracks and corrosion on wind turbine blades from drone video.</li>
       </ul></div>
   </div>
 </div></section>
@@ -337,6 +326,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);f
   var b=document.getElementById('theme'),r=document.documentElement;
   function icon(){b.innerHTML=r.dataset.theme==='dark'?'<i class="fa-solid fa-sun"></i>':'<i class="fa-solid fa-moon"></i>'}
   icon();
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)document.querySelectorAll('video').forEach(function(v){v.autoplay=false;v.pause();v.controls=true});
   b.onclick=function(){
     if(r.dataset.theme==='dark'){delete r.dataset.theme}else{r.dataset.theme='dark'}
     try{localStorage.setItem('theme',r.dataset.theme||'light')}catch(e){}
