@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="uz-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akbar Juraev</title>
+<meta name="description" content="Akbar Juraev, Birmingem universitetida robototexnika va haptika tadqiqotchisi. Odam va robot qoʻli bilan ushlagan narsasini qanday sezishini oʻrganadi.">
+<link rel="canonical" href="https://akbarjuraev.uz/">
+<link rel="alternate" hreflang="uz" href="https://akbarjuraev.uz/">
+<link rel="alternate" hreflang="en" href="https://www.akbarjuraev.com/">
+<link rel="icon" href="../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Roboto:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
+<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<style>
+:root{--bg:#fff;--text:#2b2b2b;--muted:#6c757d;--rule:#e9ecef;--link:#1565c0;--nav:#fff;--soft:#f8f9fa}
+:root[data-theme=dark]{--bg:#181a1b;--text:#e1e1e1;--muted:#9aa0a6;--rule:#2d3134;--link:#79aef2;--nav:#1e2022;--soft:#202325}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media (max-width:900px){html{scroll-padding-top:110px}}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 Roboto,system-ui,sans-serif}
+a{color:var(--link);text-decoration:none} a:hover{text-decoration:underline}
+.container{max-width:1140px;margin:0 auto;padding:0 24px}
+
+/* navbar */
+.navbar{position:sticky;top:0;z-index:10;background:var(--nav);box-shadow:0 .125rem .25rem rgba(0,0,0,.08)}
+.navbar .container{display:flex;align-items:center;height:62px;gap:28px}
+.brand{font:600 20px/1 Montserrat,sans-serif;color:var(--text)} .brand:hover{text-decoration:none}
+.navbar ul{display:flex;gap:24px;list-style:none;margin:0;padding:0;flex:1}
+.navbar ul a{font:500 14px/1 Montserrat,sans-serif;color:var(--text)}
+.navbar ul a:hover{color:var(--link);text-decoration:none}
+.theme{background:none;border:0;color:var(--muted);cursor:pointer;font-size:17px;padding:6px}
+.theme:hover{color:var(--link)}
+
+.lang{font:500 14px/1 Montserrat,sans-serif;white-space:nowrap}
+@media (max-width:900px){.lang{margin-right:14px}}
+
+/* about */
+.about{display:grid;grid-template-columns:320px 1fr;gap:56px;padding:64px 0 40px}
+.portrait{text-align:center}
+.portrait img{width:220px;height:220px;border-radius:50%;object-fit:cover;object-position:50% 18%}
+.portrait h2{font:500 26px/1.2 Montserrat,sans-serif;margin:16px 0 6px}
+.portrait .r{color:var(--muted);font-size:16px;line-height:1.45}
+.portrait .r a{color:var(--muted)}
+.icons{display:flex;justify-content:center;gap:16px;margin-top:14px;font-size:24px}
+.icons a{color:var(--muted)} .icons a:hover{color:var(--link)}
+.bio p{margin:0 0 16px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:28px}
+.cols h3{font:500 21px/1.2 Montserrat,sans-serif;margin:0 0 12px}
+.cols ul{margin:0;padding-left:20px} .cols li{margin:2px 0}
+.edu{list-style:none;padding:0!important}
+.edu li{display:grid;grid-template-columns:28px 1fr;margin:0 0 12px!important}
+.edu i{color:var(--muted);margin-top:5px}
+.edu .s{display:block;color:var(--muted);font-size:14px;line-height:1.4}
+
+/* sections */
+section{border-top:1px solid var(--rule);padding:56px 0}
+section .grid{display:grid;grid-template-columns:320px 1fr;gap:56px}
+section h1{font:300 40px/1.15 Montserrat,sans-serif;margin:0}
+.lead{color:var(--muted);margin:10px 0 0;font-size:15px}
+
+.pub{margin:0 0 22px}
+.pub .t{font:500 18px/1.35 Montserrat,sans-serif;color:var(--text)}
+.pub .a{margin-top:4px} .pub .a b{font-weight:500}
+.pub .v{color:var(--muted);font-style:italic}
+
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 32px;margin:28px 0 52px}
+.card{display:flex;flex-direction:column}
+.card video,.card img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:var(--soft);display:block;margin-bottom:14px}
+.card h2{font:500 19px/1.35 Montserrat,sans-serif;margin:0 0 8px}
+.card p{margin:0 0 14px;font-size:16px;line-height:1.55}
+.card p,.more span{text-wrap:pretty}
+.foot{display:flex;align-items:center;gap:12px;margin-top:auto}
+.foot .btn{flex:none}
+.foot span{color:var(--muted);font-size:13px;line-height:1.35}
+.exp .d{font-size:15px;margin-top:2px}
+.btn{display:inline-block;font:500 13px/1 Montserrat,sans-serif;border:1px solid var(--link);color:var(--link);border-radius:4px;padding:6px 10px}
+.btn:hover{background:var(--link);color:var(--bg);text-decoration:none}
+
+.more{list-style:none;margin:0 0 28px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:20px 48px}
+.more a,.more b{display:block;font:500 16px/1.4 Montserrat,sans-serif}
+.more span{display:block;color:var(--muted);font-size:15px;line-height:1.5;margin-top:3px}
+
+.exp{margin:0 0 20px}
+.exp .t{font:500 18px/1.35 Montserrat,sans-serif}
+.exp .o{color:var(--muted)}
+.exp ul{margin:6px 0 0;padding-left:20px;font-size:15px} .exp li{margin:3px 0}
+
+.news{list-style:none;margin:0;padding:0}
+.news li{display:grid;grid-template-columns:96px 1fr;gap:12px;margin:0 0 10px}
+.news time{color:var(--muted);font-size:15px}
+
+.quote{font-style:italic;font-size:16px;color:var(--text);margin:0 0 10px}.quote span{font-style:normal;color:var(--muted);font-size:14px;margin-left:6px}
+.contact{list-style:none;margin:0;padding:0}.contact li{display:grid;grid-template-columns:30px 1fr;margin:0 0 12px}.contact i{color:var(--muted);margin-top:5px}
+footer{border-top:1px solid var(--rule);padding:28px 0 40px;color:var(--muted);font-size:14px;text-align:center}
+
+#news details summary{cursor:pointer;color:var(--link);font-size:15px;margin:4px 0 10px;list-style:none}
+#news details summary::-webkit-details-marker{display:none}
+#news details[open] summary{display:none}
+
+@media (max-width:900px){
+  /* Section links stay on the phone, as a second row that scrolls sideways if it must. */
+  .navbar .container{flex-wrap:wrap;height:auto;gap:0;padding:12px 16px 0}
+  .brand{flex:1}
+  .navbar ul{order:3;flex:0 0 100%;justify-content:space-between;gap:6px;overflow-x:auto;padding:12px 0 12px;scrollbar-width:none}
+  .navbar ul li.cv{display:none} /* the CV icon sits under the photo */
+  .navbar ul::-webkit-scrollbar{display:none}
+  .navbar ul a{white-space:nowrap;font-size:13px}
+  /* Portrait beside the name, not above it, so the bio starts on the first screen. */
+  .portrait{display:grid;grid-template-columns:96px 1fr;gap:6px 18px;align-items:center;text-align:left}
+  .portrait img{width:96px;height:96px}
+  .portrait h2{margin:0 0 4px;font-size:23px}
+  .portrait .r{font-size:15px}
+  .icons{grid-column:1/-1;justify-content:flex-start;margin-top:8px}
+  .news li{grid-template-columns:72px 1fr;gap:10px}
+  .about,section .grid{grid-template-columns:1fr;gap:28px}
+  .about{padding-top:36px}
+  .cols{grid-template-columns:1fr;gap:20px}
+  section{padding:40px 0}
+  section h1{font-size:32px}
+  .cards,.more{grid-template-columns:1fr}
+  .cards{gap:32px;margin-bottom:36px}
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar"><div class="container">
+  <a class="brand" href="#">Akbar Juraev</a>
+  <ul>
+    <li><a href="#news">Yangiliklar</a></li>
+    <li><a href="#projects">Loyihalar</a></li>
+    <li><a href="#manuscripts">Ilmiy ishlar</a></li>
+    <li><a href="#experience">Tajriba</a></li>
+    <li><a href="#contact">Aloqa</a></li>
+    <li class="cv"><a href="../assets/Akbar_Juraev_CV.pdf">CV</a></li>
+  </ul>
+  <a class="lang" href="https://www.akbarjuraev.com/" hreflang="en" lang="en">English</a>
+  <button class="theme" id="theme" type="button" aria-label="Tungi rejim"><i class="fa-solid fa-moon"></i></button>
+</div></nav>
+
+<main class="container">
+
+<div class="about">
+  <div class="portrait">
+    <img src="../assets/photo.jpg" alt="Akbar Juraev">
+    <div>
+      <h2>Akbar Juraev</h2>
+      <div class="r">Robototexnika va haptika tadqiqotchisi<br>Sunʼiy intellekt va kompyuter fanlari<br><a href="https://www.birmingham.ac.uk/">Birmingem universiteti</a></div>
+    </div>
+    <div class="icons">
+      <a href="mailto:hello@akbarjuraev.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="../assets/Akbar_Juraev_CV.pdf" aria-label="CV"><i class="ai ai-cv"></i></a>
+      <a href="https://github.com/abyyworld" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/akbarjuraev" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="https://orcid.org/0009-0008-7883-6699" aria-label="ORCID"><i class="ai ai-orcid"></i></a>
+    </div>
+  </div>
+
+  <div class="bio">
+    <p>Odam ham, robot ham qoʻli bilan ushlagan narsasini qanday sezishini oʻrganaman. Birmingem universitetida Sunʼiy intellekt va kompyuter fanlari boʻyicha bakalavriatda oʻqiyman. Ishim haptika va robot qoʻllari haqida: robot ushlagan narsasini qanday sezadi va u bilan qanday ishlaydi, odam esa atrofidagi narsalarni qoʻli bilan qanday his qiladi.</p>
+    <p>Ikki laboratoriyada tadqiqotchi-assistent boʻlib ishlayman: <a href="https://virtualrealitylab.netlify.app">Virtual Reality Lab</a>da <a href="https://eyalofek.org/">Eyal Ofek</a>, <a href="https://dgiunchi.github.io/">Daniele Giunchi</a> va <a href="https://massimilianodiluca.info">Max Di Luca</a> bilan, <a href="https://extremeroboticslab.org/">Extreme Robotics Lab</a>da esa <a href="https://cesar514.com">Cesar Contreras</a> bilan. Bundan tashqari, Toshkentdagi Drone EduTrain startapida robototexnika va dasturiy taʼminot muhandisiman. Startap venchur sarmoyasi olgan.</p>
+    <div class="cols">
+      <div>
+        <h3>Qiziqishlarim</h3>
+        <ul>
+          <li>Sezadigan robotlar (taktil sensorlar)</li>
+          <li>Simulyatsiyada oʻrgangan robotni haqiqiy hayotda ishlatish</li>
+          <li>Odam qoʻli bilan nimani qanday sezishi</li>
+          <li>Odam va robotning yonma-yon ishlashi</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Taʼlim</h3>
+        <ul class="edu">
+          <li><i class="fa-solid fa-graduation-cap"></i><span>Sunʼiy intellekt va kompyuter fanlari, bakalavr, 2025-2028<span class="s">Birmingem universiteti &middot; First Class, eng yuqori daraja (kutilmoqda)</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<section id="news"><div class="grid">
+  <div><h1>Yangiliklar</h1></div>
+  <div>
+    <ul class="news">
+      <li><time>Dek 2026</time><span>Londondagi Orchestra xakatonida (Entrepreneurs First) bir kunda yolgʻiz oʻzim <a href="https://annolieberto--handup-web.us-east.modal.run">Ribota</a>ni yasadim. Bu uy roboti: nima qilishni aniq bilmasa, egasiga qoʻngʻiroq qiladi.</span></li>
+      <li><time>Noy 2026</time><span>Londondagi Reality Check robototexnika xakatonida Sim2Real Squad jamoasi bilan qatnashdim. MuJoCo simulyatorida UR12e robot qoʻli bolt va gaykalarni joyiga qoʻyadigan dastur yozdik.</span></li>
+      <li><time>Sen 2026</time><span><a href="https://extremeroboticslab.org/">Extreme Robotics Lab</a>ga tadqiqotchi-assistent boʻlib kirdim, Cesar Contreras bilan ishlayapman.</span></li>
+      </ul><details><summary>Barcha yangiliklar</summary><ul class="news">
+      <li><time>Sen 2026</time><span>Robototexnika boʻyicha ikkita ishimni ochiq eʼlon qildim. Biri kamera tasvirini real vaqtda qayta ishlaydigan ROS 2 dasturi, C++ da yozilgan. Ikkinchisi MuJoCo simulyatorida robotga ushlashni oʻrgatganda natija tasodifga (random seed) qanchalik bogʻliqligi haqida.</span></li>
+      <li><time>Iyn 2026</time><span>Drone EduTrain startapiga robototexnika va dasturiy taʼminot muhandisi boʻlib kirdim. Startap venchur sarmoyasi olgan, UzCombinator 2-mavsumida qatnashgan.</span></li>
+      <li><time>May 2026</time><span><a href="https://virtualrealitylab.netlify.app">Virtual Reality Lab</a>ga tadqiqotchi-assistent boʻlib kirdim.</span></li>
+      </ul></details>
+  </div>
+</div></section>
+<section id="projects">
+  <h1>Loyihalar</h1>
+  <div class="cards">
+    <div class="card">
+      <video src="../assets/media/bolt-and-nut.mp4" poster="../assets/media/bolt-and-nut.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Simulyatsiyadagi robot qoʻli kichik boltni olib, koʻk moslamaga joylaydi, keyin gayka bilan ham shunday qiladi"></video>
+      <h2>Bolt va gaykalarni joyiga qoʻyadigan robot qoʻli</h2>
+      <p>Detallarni oʻzi topadi, yaxshi ushlaganini tekshiradi va joyiga qoʻyadi. Avvaliga robot 663 N gacha kuch bilan bosardi, jamoamiz buni 150 N dan pastga tushirdi: haqiqiy robot shu chegarada oʻzi toʻxtab qoladi. Londondagi Reality Check xakatonida Komiljon Kosimov va Shohjahon Jonuzokov bilan birga qilganmiz.</p>
+      <div class="foot"><a class="btn" href="https://github.com/abyyworld/sim2real-squad-policy"><i class="fa-brands fa-github"></i> Kod</a><span>Simulyatsiyada</span></div>
+    </div>
+    <div class="card">
+      <video src="../assets/media/ribota.mp4" poster="../assets/media/ribota-clip.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Uy roboti qizil toʻpni savatga soladi, oʻyinchoq mashinalarni esa polda qoldiradi"></video>
+      <h2>Ribota: bilmasa, soʻraydigan uy roboti</h2>
+      <p>Oʻyinchoq mashinalarni yigʻishtirsinmi yoki bolangiz hali oʻynayaptimi? Robot aniq bilmasa, toʻxtab, sizga qoʻngʻiroq qiladi va javobingizni eslab qoladi. Birinchi versiyasini Londondagi Orchestra xakatonida bir kunda yolgʻiz oʻzim yasaganman.</p>
+      <div class="foot"><a class="btn" href="https://annolieberto--handup-web.us-east.modal.run"><i class="fa-solid fa-play"></i> Demo</a><span>Uylar simulyatsiyada, robot animatsiya</span></div>
+    </div>
+    <div class="card">
+      <video src="../assets/media/python-cpp.mp4" poster="../assets/media/python-cpp.jpg" autoplay muted loop playsinline preload="none" aria-label="Simulyatsiyadagi ikki robot qoʻli krot urish oʻyinini oʻynaydi: birini Python, birini C++ boshqaradi"></video>
+      <h2>Bitta robot, ikkita dastur: Python va C++</h2>
+      <p>Robotning koʻrish dasturini ikki marta yozdim: Python va C++ da. Keyin ROS 2 da ikkalasining tezligini oʻlchadim. Videoda ikkita robot qoʻli krot urish oʻyinini oʻynayapti, kechikishlari esa men oʻlchagandek.</p>
+      <div class="foot"><a class="btn" href="https://github.com/abyyworld/ros2-grasp-latency"><i class="fa-brands fa-github"></i> Kod</a><span>Oʻyin simulyatsiyada, kechikishlar haqiqiy</span></div>
+    </div>
+    <div class="card">
+      <img src="../assets/media/say-it-again.jpg" alt="VR dagi tadqiqot sahnasi: ochiq maydondagi gulxan, oq shar va oq kub" loading="lazy">
+      <h2>Say It Again</h2>
+      <p>VR dagi ovozli sunʼiy intellekt xato qiladi, lekin nega xato qilganini aytmaydi. Kimni ayblaysiz: oʻzingiznimi yoki mashinanimi? Bu tadqiqotning dasturini men yozdim, tadqiqot rejasini esa birga tuzdik.</p>
+      <div class="foot"><a class="btn" href="https://github.com/abyyworld/say-it-again"><i class="fa-brands fa-github"></i> Kod</a><span>VR sahnasi</span></div>
+    </div>
+  </div>
+  <ul class="more">
+    <li><b>RoomCall</b><span>Xonani telefonda skaner qilib, bitta havola yuborasiz. Qoʻngʻiroqdagilar oʻsha xonaga kirib, narsalarni qoʻliga olib koʻradi. Odam nimani qanday sezishi haqidagi keyingi tadqiqotimni shu yerda oʻtkazaman.</span></li>
+    <li><a href="https://github.com/abyyworld/Interactive-correction-for-manipulation">Robot xato qilsa, qachon toʻgʻrilash kerak?</a><span>Xato koʻringan paytdami yoki xatoga sabab boʻlgan joyga qaytibmi? Toʻgʻrilashning toʻrt xil usulini simulyatsiyadagi robot qoʻlida solishtiradi.</span></li>
+    <li><b>Sirpanishni sezadigan qisqich</b><span>Extreme Robotics Lab qisqichi: ushlagan narsasi sirpansa, mahkamroq siqadi. Men uni haqiqiy UR10e robotida ishlatdim va sinov dasturlarini yozdim.</span></li>
+    <li><a href="https://github.com/abyyworld/Simulated-grasping">Robot ushlashni oʻzi oʻrganadi</a><span>Bitta RGB-D rasmga qarab, narsani qayeridan ushlash yaxshiroqligini topadi. Bunday usullarni solishtirish uchun bir marta sinash yetmasligini ham koʻrsatadi: bir nechta random seed kerak.</span></li>
+    <li><a href="https://github.com/abyyworld/language-to-robot-actions">Soʻz bilan boshqariladigan robot</a><span>Rejani til modeli tuzadi. Robot qoʻli yetmaydigan qadam boʻlsa, tekshiruvchi dastur uni oʻtkazmaydi.</span></li>
+    <li><a href="https://github.com/abyyworld/indoor-llm">Sunʼiy intellekt yaratgan xonalar</a><span>Sunʼiy intellekt odamni tinchlantiradigan VR xona yarata oladimi? Rangi, materiali, yuzasining gʻadir-budurligi va yorugʻligini oʻzi tanlaydi.</span></li>
+    <li><a href="https://github.com/abyyworld/semantic-mapping">3D semantik xaritalardagi xatolar</a><span>Nega aniqligi pastroq model baʼzan yaxshiroq xarita chiqaradi?</span></li>
+    <li><a href="https://abyyworld.github.io/Drone-visualisation-training/">Dron bilan tekshirish ilovasi</a><span>Dron videosidan odamlarni topadi. Internetsiz, dronning oʻz pultida ishlaydi. Brauzerda ham sinab koʻrsa boʻladi.</span></li>
+  </ul>
+  <a class="btn" href="https://github.com/abyyworld"><i class="fa-brands fa-github"></i> Barcha kodlar GitHubʼda</a>
+</section>
+<section id="manuscripts"><div class="grid">
+  <div><h1>Ilmiy ishlar</h1></div>
+  <div>
+    <div class="pub">
+      <div class="t">Omni-Connect: Gesture-Driven Cross-Device Interaction</div>
+      <div class="a"><b>Akbar Juraev</b>, Eyal Ofek, Daniele Giunchi, Massimiliano Di Luca</div>
+      <div class="v">Birinchi muallif &middot; tayyorlanmoqda, ACM UIST 2027 ga moʻljallangan</div>
+    </div>
+    <div class="pub">
+      <div class="t">Worlds That Think With Us: Always-On Agentic XR Needs a Runtime Contract</div>
+      <div class="a">Daniele Giunchi bilan</div>
+      <div class="v">Hammuallif &middot; qayta ishlanmoqda</div>
+    </div>
+  </div>
+</div></section>
+<section id="experience"><div class="grid">
+  <div><h1>Tajriba</h1></div>
+  <div>
+    <div class="exp"><div class="t">Tadqiqotchi-assistent</div>
+      <div class="o">Extreme Robotics Lab, Birmingem universiteti &middot; 2026-yil sentabrdan hozirgacha</div>
+      <div class="o">Cesar Contreras bilan &middot; ROS 2, MoveIt, RViz</div>
+      <ul>
+        <li>Laboratoriyadagi haqiqiy UR10e robotida sirpanishni sezadigan qisqichni ishlatdim. Barmoqlari uchidagi ikkita optik sensor narsa sirpanayotganini sezadi, dastur esa sirpanish toʻxtaguncha qisqichni mahkamroq siqadi.</li>
+        <li>Uni boshqa robotlarga, Franka Panda va KUKA LBR ga ham moslash ustida ishladim.</li>
+        <li>Sinovlarni oʻtkazib, natijasini tahlil qiladigan dasturlarni yozdim. Qisqichni laboratoriya tadqiqotchilariga koʻrsatishda ham yordam berdim.</li>
+      </ul></div>
+    <div class="exp"><div class="t">Tadqiqotchi-assistent</div>
+      <div class="o">Virtual Reality Lab, Birmingem universiteti &middot; 2026-yil maydan hozirgacha</div>
+      <div class="o">Eyal Ofek, Daniele Giunchi va Max Di Luca bilan</div>
+      <ul>
+        <li>Omni-Connect ishining birinchi muallifiman: noutbukdagi narsani qoʻlingiz bilan olib, telefon yoki planshetga qoʻyasiz.</li>
+        <li>Tizimni Meta kompaniyasining Project Aria Gen 2 koʻzoynagida qurdim, 20 kishi bilan ikkita tadqiqot oʻtkazdim, natijalarni tahlil qilib, maqolasini yozdim.</li>
+        <li>Yana ikkita VR tadqiqotning dasturini yozdim. Birida ovozli sunʼiy intellekt xato qilsa, odamlar kimni ayblashini oʻrganamiz. Ikkinchisida sunʼiy intellekt odamda maʼlum bir kayfiyat uygʻotadigan xonalar yaratadi.</li>
+      </ul></div>
+    <div class="exp"><div class="t">Robototexnika va dasturiy taʼminot muhandisi</div>
+      <div class="o">Drone EduTrain, venchur sarmoyasi olgan, UzCombinator 2-mavsumi gʻolibi &middot; 2026-yil iyundan hozirgacha</div>
+      <div class="o">Toshkent (yozda), keyin masofadan &middot; Python, PyTorch, LiteRT</div>
+      <ul>
+        <li>Dron bilan tekshirish ilovasini ishlab chiqdim, kompaniya uni investorlarga koʻrsatadi. Ilova internetsiz, dronning oʻz pultida ishlaydi.</li>
+        <li>Bir nechta modelni haqiqiy dron videosida solishtirib, mosini tanladim. Har bir odamni kadrma-kadr kuzatib boradigan qismini ham yozdim.</li>
+        <li>Sinov parvozlarida dronni oʻzim uchiraman, yangi versiya chiqarsa boʻladimi yoki yoʻqmi, hal qilaman.</li>
+        <li>Hozir dron videosidan shamol turbinasi parraklaridagi yoriq va zangni topish ustida ishlayapman.</li>
+      </ul></div>
+    <div class="exp"><div class="t">Mehmon tadqiqotchi (Visiting Researcher)</div>
+      <div class="o">Toshkent shahridagi Turin politexnika universiteti &middot; 2026-yil sentabr</div>
+      <ul>
+        <li>Tasvirni taniydigan modellardan qaysi biri dronda yaxshiroq ishlashini oʻrgandim, ularni qoʻshimcha oʻqitdim va ochiq havoda sinadim.</li>
+        <li>Sinovlarda dronni uchirdim, uni yigʻishga ham yordamlashdim.</li>
+      </ul></div>
+  </div>
+</div></section>
+
+<section id="teaching"><div class="grid">
+  <div><h1>Dars berish va jamoat ishlari</h1></div>
+  <div>
+    <div class="exp"><div class="t">Talabalar elchisi (Student Ambassador)</div>
+      <div class="o">Birmingham International Academy, Birmingem universiteti &middot; 2025-yil oktabrdan 2026-yil iyungacha</div>
+      <ul>
+        <li>Tayyorlov kursiga (Foundation Year) kelgan yangi talabalarga, koʻpchiligi xorijlik, oʻqish va Buyuk Britaniyadagi hayotga qanday koʻnikish haqida gapirib berdim. Tezroq moslashib olishlari uchun tadbirlar ham tashkil qildim.</li>
+      </ul></div>
+    <div class="exp"><div class="t">Oʻqituvchi va universitetga kirish boʻyicha maslahatchi</div>
+      <div class="o">SATashkent College Prep Company, Toshkent &middot; 2024-yil sentabrdan 2025-yil yanvargacha</div>
+      <ul>
+        <li>Ingliz tili va matematikadan yakkama-yakka dars berdim, har bir oʻquvchiga alohida maslahat berdim. Test savollarini birga tuzdik. Universitetga hujjat topshirishda oʻquvchilar va oilalariga yoʻl koʻrsatdim.</li>
+      </ul></div>
+  </div>
+</div></section>
+
+
+<section id="contact"><div class="grid">
+  <div><h1>Aloqa</h1></div>
+  <div>
+    <ul class="contact">
+      <li><i class="fa-solid fa-envelope"></i><a href="mailto:hello@akbarjuraev.com">hello@akbarjuraev.com</a></li>
+      <li><i class="fa-solid fa-location-dot"></i><span>School of Computer Science, University of Birmingham, Edgbaston B15 2TT, UK</span></li>
+      <li><i class="fa-brands fa-linkedin"></i><a href="https://www.linkedin.com/in/akbarjuraev">linkedin.com/in/akbarjuraev</a></li>
+      <li><i class="fa-brands fa-github"></i><a href="https://github.com/abyyworld">github.com/abyyworld</a></li>
+    </ul>
+  </div>
+</div></section>
+
+</main>
+<footer><p class="quote">Buyuklik sari.</p>&copy; 2026 Akbar Juraev</footer>
+
+<script>
+(function(){
+  var b=document.getElementById('theme'),r=document.documentElement;
+  function icon(){b.innerHTML=r.dataset.theme==='dark'?'<i class="fa-solid fa-sun"></i>':'<i class="fa-solid fa-moon"></i>'}
+  icon();
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)document.querySelectorAll('video').forEach(function(v){v.autoplay=false;v.pause();v.controls=true});
+  b.onclick=function(){
+    if(r.dataset.theme==='dark'){delete r.dataset.theme}else{r.dataset.theme='dark'}
+    try{localStorage.setItem('theme',r.dataset.theme||'light')}catch(e){}
+    icon();
+  };
+})();
+</script>
+</body>
+</html>
